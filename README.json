@@ -3026,7 +3026,7 @@
                 "id": 228192114,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-21T21:23:08Z",
+                "last_commit": "2026-11-28T21:22:56Z",
                 "open_issues": 4,
                 "owner": "wwwcojp",
                 "repo": "ja_sentence_segmenter",
@@ -3279,7 +3279,7 @@
                 "id": 228192114,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-21T21:23:08Z",
+                "last_commit": "2026-11-28T21:22:56Z",
                 "open_issues": 4,
                 "owner": "wwwcojp",
                 "repo": "ja_sentence_segmenter",
@@ -4384,7 +4384,7 @@
                 "open_issues": 13,
                 "owner": "kotaro-kinoshita",
                 "repo": "yomitoku",
-                "stars": 1713,
+                "stars": 1715,
                 "topics": [
                   "deep-learning",
                   "layout-analysis",
@@ -4411,7 +4411,7 @@
                 "open_issues": 5,
                 "owner": "ndl-lab",
                 "repo": "ndlocr-lite",
-                "stars": 1440,
+                "stars": 1442,
                 "topics": []
               },
               "first_seen": "2026-11-10T00:17:58.172Z"
@@ -4511,7 +4511,7 @@
                 "open_issues": 23,
                 "owner": "AuroraWright",
                 "repo": "owocr",
-                "stars": 319,
+                "stars": 320,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:35:22.918Z"
@@ -5064,7 +5064,7 @@
                 "open_issues": 23,
                 "owner": "AuroraWright",
                 "repo": "owocr",
-                "stars": 319,
+                "stars": 320,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:35:22.918Z"
@@ -5085,7 +5085,7 @@
                 "open_issues": 13,
                 "owner": "kotaro-kinoshita",
                 "repo": "yomitoku",
-                "stars": 1713,
+                "stars": 1715,
                 "topics": [
                   "deep-learning",
                   "layout-analysis",
@@ -5300,7 +5300,7 @@
                 "open_issues": 5,
                 "owner": "ndl-lab",
                 "repo": "ndlocr-lite",
-                "stars": 1440,
+                "stars": 1442,
                 "topics": []
               },
               "first_seen": "2026-11-10T00:17:58.172Z"
@@ -6736,10 +6736,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-25T08:20:26Z",
-                    "open_issues": 1,
+                    "open_issues": 2,
                     "owner": "nanaism",
                     "repo": "yomiyasu",
-                    "stars": 3570,
+                    "stars": 3580,
                     "topics": [
                       "agent-skills",
                       "ai-writing",
@@ -6823,7 +6823,7 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-26T18:41:13Z",
-                    "open_issues": 95,
+                    "open_issues": 96,
                     "owner": "VOICEVOX",
                     "repo": "voicevox_engine",
                     "stars": 1787,
@@ -6868,7 +6868,7 @@
                     "open_issues": 19,
                     "owner": "Aratako",
                     "repo": "Irodori-TTS",
-                    "stars": 1690,
+                    "stars": 1692,
                     "topics": [
                       "diffusion-models",
                       "flow-matching",
@@ -7093,7 +7093,7 @@
                     "open_issues": 4,
                     "owner": "ayutaz",
                     "repo": "piper-plus",
-                    "stars": 244,
+                    "stars": 245,
                     "topics": [
                       "cross-platform",
                       "csharp",
@@ -7203,11 +7203,11 @@
                     "id": 766779347,
                     "language": "Python",
                     "license": "LGPL-3.0",
-                    "last_commit": "2026-11-17T20:44:47Z",
+                    "last_commit": "2026-11-28T12:14:13Z",
                     "open_issues": 2,
                     "owner": "Aivis-Project",
                     "repo": "AivisSpeech-Engine",
-                    "stars": 187,
+                    "stars": 188,
                     "topics": [
                       "aivis-project",
                       "aivm",
@@ -7310,7 +7310,7 @@
                     "open_issues": 5,
                     "owner": "ku-nlp",
                     "repo": "kwja",
-                    "stars": 150,
+                    "stars": 151,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -7507,7 +7507,7 @@
                     "open_issues": 0,
                     "owner": "kgmkm",
                     "repo": "novel2agent-jp",
-                    "stars": 113,
+                    "stars": 114,
                     "topics": [
                       "ai-agents",
                       "creative-writing",
@@ -7694,7 +7694,7 @@
                     "id": 14901055,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-22T19:49:05Z",
+                    "last_commit": "2026-11-28T13:20:19Z",
                     "open_issues": 15,
                     "owner": "cihai",
                     "repo": "cihai",
@@ -8165,6 +8165,36 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "Emoji-TTS",
+                  "description": "A fork of Irodori-TTS. It includes tools for generating captions (such as with LLM-Studio) and merging models. The inference capabilities have also been enhanced with features like continuous generation and voice quality adjustment.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "A fork of Irodori-TTS. It includes tools for generating captions (such as with LLM-Studio) and merging models. The inference capabilities have also been enhanced with features like continuous generation and voice quality adjustment.",
+                    "homepage": null,
+                    "id": 1170310365,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-10-15T17:33:53Z",
+                    "open_issues": 0,
+                    "owner": "iron-mukakin",
+                    "repo": "Emoji-TTS",
+                    "stars": 54,
+                    "topics": [
+                      "diffusion-models",
+                      "echo-tts",
+                      "flow-matching",
+                      "python",
+                      "speech-synthesis",
+                      "text-to-speech",
+                      "tts",
+                      "voice-cloning"
+                    ]
+                  },
+                  "first_seen": "2026-10-26T21:04:25.587Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "tinysegmenter",
                   "description": "tokenizer specified for Japanese",
                   "children": [],
@@ -8183,36 +8213,6 @@
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "Emoji-TTS",
-                  "description": "A fork of Irodori-TTS. It includes tools for generating captions (such as with LLM-Studio) and merging models. The inference capabilities have also been enhanced with features like continuous generation and voice quality adjustment.",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "A fork of Irodori-TTS. It includes tools for generating captions (such as with LLM-Studio) and merging models. The inference capabilities have also been enhanced with features like continuous generation and voice quality adjustment.",
-                    "homepage": null,
-                    "id": 1170310365,
-                    "language": "Python",
-                    "license": "MIT",
-                    "last_commit": "2026-10-15T17:33:53Z",
-                    "open_issues": 0,
-                    "owner": "iron-mukakin",
-                    "repo": "Emoji-TTS",
-                    "stars": 53,
-                    "topics": [
-                      "diffusion-models",
-                      "echo-tts",
-                      "flow-matching",
-                      "python",
-                      "speech-synthesis",
-                      "text-to-speech",
-                      "tts",
-                      "voice-cloning"
-                    ]
-                  },
-                  "first_seen": "2026-10-26T21:04:25.587Z"
                 },
                 {
                   "node_type": "item",
@@ -8619,6 +8619,27 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "mozcdic-ut-jawiki",
+                  "description": "Mozc UT Jawiki Dictionary is a dictionary generated from the Japanese Wikipedia for Mozc.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "A dictionary generated from the Japanese Wikipedia for Mozc.",
+                    "homepage": null,
+                    "id": 589153846,
+                    "language": null,
+                    "license": "NOASSERTION",
+                    "last_commit": "2026-11-03T19:29:20Z",
+                    "open_issues": 0,
+                    "owner": "utuhiro78",
+                    "repo": "mozcdic-ut-jawiki",
+                    "stars": 35,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-29T00:35:22.918Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "shisa-v2",
                   "description": "Japanese / English Bilingual LLM",
                   "children": [],
@@ -8685,27 +8706,6 @@
                       "japanese",
                       "mecab"
                     ]
-                  },
-                  "first_seen": "2026-08-29T00:35:22.918Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "mozcdic-ut-jawiki",
-                  "description": "Mozc UT Jawiki Dictionary is a dictionary generated from the Japanese Wikipedia for Mozc.",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "A dictionary generated from the Japanese Wikipedia for Mozc.",
-                    "homepage": null,
-                    "id": 589153846,
-                    "language": null,
-                    "license": "NOASSERTION",
-                    "last_commit": "2026-11-03T19:29:20Z",
-                    "open_issues": 0,
-                    "owner": "utuhiro78",
-                    "repo": "mozcdic-ut-jawiki",
-                    "stars": 34,
-                    "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
                 },
@@ -10364,8 +10364,8 @@
                     "id": 836037054,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-13T17:37:31Z",
-                    "open_issues": 1,
+                    "last_commit": "2026-11-28T19:48:30Z",
+                    "open_issues": 0,
                     "owner": "tsukumijima",
                     "repo": "marine-plus",
                     "stars": 9,
@@ -13752,7 +13752,7 @@
                     "open_issues": 5,
                     "owner": "ku-nlp",
                     "repo": "kwja",
-                    "stars": 150,
+                    "stars": 151,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -13840,7 +13840,7 @@
                     "id": 14901055,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-22T19:49:05Z",
+                    "last_commit": "2026-11-28T13:20:19Z",
                     "open_issues": 15,
                     "owner": "cihai",
                     "repo": "cihai",
@@ -14483,7 +14483,7 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-26T18:41:13Z",
-                    "open_issues": 95,
+                    "open_issues": 96,
                     "owner": "VOICEVOX",
                     "repo": "voicevox_engine",
                     "stars": 1787,
@@ -14892,7 +14892,7 @@
                     "open_issues": 0,
                     "owner": "utuhiro78",
                     "repo": "mozcdic-ut-jawiki",
-                    "stars": 34,
+                    "stars": 35,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -15828,7 +15828,7 @@
                     "open_issues": 4,
                     "owner": "ayutaz",
                     "repo": "piper-plus",
-                    "stars": 244,
+                    "stars": 245,
                     "topics": [
                       "cross-platform",
                       "csharp",
@@ -16040,8 +16040,8 @@
                     "id": 836037054,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-13T17:37:31Z",
-                    "open_issues": 1,
+                    "last_commit": "2026-11-28T19:48:30Z",
+                    "open_issues": 0,
                     "owner": "tsukumijima",
                     "repo": "marine-plus",
                     "stars": 9,
@@ -16445,7 +16445,7 @@
                     "open_issues": 19,
                     "owner": "Aratako",
                     "repo": "Irodori-TTS",
-                    "stars": 1690,
+                    "stars": 1692,
                     "topics": [
                       "diffusion-models",
                       "flow-matching",
@@ -16543,7 +16543,7 @@
                     "open_issues": 0,
                     "owner": "kgmkm",
                     "repo": "novel2agent-jp",
-                    "stars": 113,
+                    "stars": 114,
                     "topics": [
                       "ai-agents",
                       "creative-writing",
@@ -16848,10 +16848,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-25T08:20:26Z",
-                    "open_issues": 1,
+                    "open_issues": 2,
                     "owner": "nanaism",
                     "repo": "yomiyasu",
-                    "stars": 3570,
+                    "stars": 3580,
                     "topics": [
                       "agent-skills",
                       "ai-writing",
@@ -16991,7 +16991,7 @@
                     "open_issues": 0,
                     "owner": "iron-mukakin",
                     "repo": "Emoji-TTS",
-                    "stars": 53,
+                    "stars": 54,
                     "topics": [
                       "diffusion-models",
                       "echo-tts",
@@ -17017,11 +17017,11 @@
                     "id": 766779347,
                     "language": "Python",
                     "license": "LGPL-3.0",
-                    "last_commit": "2026-11-17T20:44:47Z",
+                    "last_commit": "2026-11-28T12:14:13Z",
                     "open_issues": 2,
                     "owner": "Aivis-Project",
                     "repo": "AivisSpeech-Engine",
-                    "stars": 187,
+                    "stars": 188,
                     "topics": [
                       "aivis-project",
                       "aivm",
@@ -17503,11 +17503,11 @@
                     "id": 34376625,
                     "language": "C++",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-26T18:03:35Z",
+                    "last_commit": "2026-11-28T04:03:49Z",
                     "open_issues": 31,
                     "owner": "google",
                     "repo": "mozc",
-                    "stars": 3045,
+                    "stars": 3046,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -17706,11 +17706,11 @@
                     "id": 34376625,
                     "language": "C++",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-26T18:03:35Z",
+                    "last_commit": "2026-11-28T04:03:49Z",
                     "open_issues": 31,
                     "owner": "google",
                     "repo": "mozc",
-                    "stars": 3045,
+                    "stars": 3046,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -17835,8 +17835,8 @@
                 "id": 235590808,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-27T23:16:02Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-28T16:10:02Z",
+                "open_issues": 6,
                 "owner": "lindera",
                 "repo": "lindera",
                 "stars": 711,
@@ -18068,8 +18068,8 @@
                 "id": 235590808,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-27T23:16:02Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-28T16:10:02Z",
+                "open_issues": 6,
                 "owner": "lindera",
                 "repo": "lindera",
                 "stars": 711,
@@ -19105,10 +19105,10 @@
                     "language": "Rust",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T21:47:54Z",
-                    "open_issues": 51,
+                    "open_issues": 62,
                     "owner": "koharu-rs",
                     "repo": "koharu",
-                    "stars": 6862,
+                    "stars": 6873,
                     "topics": [
                       "computer-vision",
                       "deep-learning",
@@ -19136,11 +19136,11 @@
                     "id": 401730442,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T02:53:36Z",
+                    "last_commit": "2026-11-28T01:32:01Z",
                     "open_issues": 169,
                     "owner": "VOICEVOX",
                     "repo": "voicevox_core",
-                    "stars": 1150,
+                    "stars": 1152,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -19161,7 +19161,7 @@
                     "open_issues": 1,
                     "owner": "daac-tools",
                     "repo": "daachorse",
-                    "stars": 287,
+                    "stars": 288,
                     "topics": [
                       "aho-corasick",
                       "double-array",
@@ -19264,7 +19264,7 @@
                     "id": 1337383093,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-11-25T19:10:22Z",
+                    "last_commit": "2026-11-28T00:57:48Z",
                     "open_issues": 10,
                     "owner": "nwiizo",
                     "repo": "suiko",
@@ -19322,7 +19322,7 @@
                     "id": 141400388,
                     "language": "Rust",
                     "license": null,
-                    "last_commit": "2026-11-27T08:37:57Z",
+                    "last_commit": "2026-11-28T12:44:24Z",
                     "open_issues": 2,
                     "owner": "Asutorufa",
                     "repo": "dictdeck",
@@ -19362,7 +19362,7 @@
                     "open_issues": 7,
                     "owner": "mcgrizzz",
                     "repo": "Yomine",
-                    "stars": 67,
+                    "stars": 68,
                     "topics": [
                       "anki",
                       "flashcards",
@@ -19413,8 +19413,8 @@
                     "id": 579599640,
                     "language": "Rust",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-25T07:10:55Z",
-                    "open_issues": 10,
+                    "last_commit": "2026-11-28T17:18:36Z",
+                    "open_issues": 12,
                     "owner": "jpreprocess",
                     "repo": "jpreprocess",
                     "stars": 61,
@@ -19535,6 +19535,35 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "niinii",
+                  "description": "Japanese glossator for assisted reading of text using Ichiran",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Japanese glossator for assisted reading of text using Ichiran",
+                    "homepage": null,
+                    "id": 380611534,
+                    "language": "Rust",
+                    "license": "MIT",
+                    "last_commit": "2026-11-28T21:03:05Z",
+                    "open_issues": 1,
+                    "owner": "Netdex",
+                    "repo": "niinii",
+                    "stars": 18,
+                    "topics": [
+                      "dictionary",
+                      "gloss",
+                      "japanese",
+                      "japanese-language",
+                      "language",
+                      "translation",
+                      "visual-novel"
+                    ]
+                  },
+                  "first_seen": "2026-08-29T00:35:22.918Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "jisho",
                   "description": "Jisho is a CLI tool & Rust library that provides a Japanese-English dictionary.",
                   "children": [],
@@ -19553,35 +19582,6 @@
                     "topics": [
                       "japanese-dictionary",
                       "jmdict"
-                    ]
-                  },
-                  "first_seen": "2026-08-29T00:35:22.918Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "niinii",
-                  "description": "Japanese glossator for assisted reading of text using Ichiran",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "Japanese glossator for assisted reading of text using Ichiran",
-                    "homepage": null,
-                    "id": 380611534,
-                    "language": "Rust",
-                    "license": "MIT",
-                    "last_commit": "2026-11-27T14:41:56Z",
-                    "open_issues": 0,
-                    "owner": "Netdex",
-                    "repo": "niinii",
-                    "stars": 17,
-                    "topics": [
-                      "dictionary",
-                      "gloss",
-                      "japanese",
-                      "japanese-language",
-                      "language",
-                      "translation",
-                      "visual-novel"
                     ]
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -19779,7 +19779,7 @@
                     "open_issues": 1,
                     "owner": "daac-tools",
                     "repo": "daachorse",
-                    "stars": 287,
+                    "stars": 288,
                     "topics": [
                       "aho-corasick",
                       "double-array",
@@ -19923,11 +19923,11 @@
                     "id": 401730442,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T02:53:36Z",
+                    "last_commit": "2026-11-28T01:32:01Z",
                     "open_issues": 169,
                     "owner": "VOICEVOX",
                     "repo": "voicevox_core",
-                    "stars": 1150,
+                    "stars": 1152,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -20000,11 +20000,11 @@
                     "id": 380611534,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T14:41:56Z",
-                    "open_issues": 0,
+                    "last_commit": "2026-11-28T21:03:05Z",
+                    "open_issues": 1,
                     "owner": "Netdex",
                     "repo": "niinii",
-                    "stars": 17,
+                    "stars": 18,
                     "topics": [
                       "dictionary",
                       "gloss",
@@ -20082,8 +20082,8 @@
                     "id": 579599640,
                     "language": "Rust",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-25T07:10:55Z",
-                    "open_issues": 10,
+                    "last_commit": "2026-11-28T17:18:36Z",
+                    "open_issues": 12,
                     "owner": "jpreprocess",
                     "repo": "jpreprocess",
                     "stars": 61,
@@ -20174,10 +20174,10 @@
                     "language": "Rust",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T21:47:54Z",
-                    "open_issues": 51,
+                    "open_issues": 62,
                     "owner": "koharu-rs",
                     "repo": "koharu",
-                    "stars": 6862,
+                    "stars": 6873,
                     "topics": [
                       "computer-vision",
                       "deep-learning",
@@ -20209,7 +20209,7 @@
                     "open_issues": 7,
                     "owner": "mcgrizzz",
                     "repo": "Yomine",
-                    "stars": 67,
+                    "stars": 68,
                     "topics": [
                       "anki",
                       "flashcards",
@@ -20261,7 +20261,7 @@
                     "id": 141400388,
                     "language": "Rust",
                     "license": null,
-                    "last_commit": "2026-11-27T08:37:57Z",
+                    "last_commit": "2026-11-28T12:44:24Z",
                     "open_issues": 2,
                     "owner": "Asutorufa",
                     "repo": "dictdeck",
@@ -20391,7 +20391,7 @@
                     "id": 1337383093,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-11-25T19:10:22Z",
+                    "last_commit": "2026-11-28T00:57:48Z",
                     "open_issues": 10,
                     "owner": "nwiizo",
                     "repo": "suiko",
@@ -20468,7 +20468,7 @@
                 "open_issues": 22,
                 "owner": "takuyaa",
                 "repo": "kuromoji.js",
-                "stars": 1011,
+                "stars": 1012,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:35:22.918Z"
@@ -20581,7 +20581,7 @@
                 "open_issues": 22,
                 "owner": "takuyaa",
                 "repo": "kuromoji.js",
-                "stars": 1011,
+                "stars": 1012,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:35:22.918Z"
@@ -21496,11 +21496,11 @@
                     "id": 389984027,
                     "language": "TypeScript",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-27T12:53:17Z",
-                    "open_issues": 359,
+                    "last_commit": "2026-11-28T12:10:47Z",
+                    "open_issues": 356,
                     "owner": "VOICEVOX",
                     "repo": "voicevox",
-                    "stars": 3313,
+                    "stars": 3315,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -21558,7 +21558,7 @@
                     "open_issues": 1,
                     "owner": "cokice",
                     "repo": "japanese-analyzer",
-                    "stars": 804,
+                    "stars": 805,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -21576,7 +21576,7 @@
                     "language": "JavaScript",
                     "license": null,
                     "last_commit": "2026-11-17T13:49:09Z",
-                    "open_issues": 7,
+                    "open_issues": 8,
                     "owner": "bangumi-data",
                     "repo": "bangumi-data",
                     "stars": 665,
@@ -22192,7 +22192,7 @@
                     "language": "JavaScript",
                     "license": null,
                     "last_commit": "2026-11-17T13:49:09Z",
-                    "open_issues": 7,
+                    "open_issues": 8,
                     "owner": "bangumi-data",
                     "repo": "bangumi-data",
                     "stars": 665,
@@ -22506,11 +22506,11 @@
                     "id": 389984027,
                     "language": "TypeScript",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-27T12:53:17Z",
-                    "open_issues": 359,
+                    "last_commit": "2026-11-28T12:10:47Z",
+                    "open_issues": 356,
                     "owner": "VOICEVOX",
                     "repo": "voicevox",
-                    "stars": 3313,
+                    "stars": 3315,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -22584,7 +22584,7 @@
                     "open_issues": 1,
                     "owner": "cokice",
                     "repo": "japanese-analyzer",
-                    "stars": 804,
+                    "stars": 805,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -22979,7 +22979,7 @@
                     "open_issues": 3,
                     "owner": "greymd",
                     "repo": "ojichat",
-                    "stars": 1279,
+                    "stars": 1280,
                     "topics": [
                       "golang-cli",
                       "joke"
@@ -23179,7 +23179,7 @@
                     "id": 1266302957,
                     "language": "Go",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T02:52:46Z",
+                    "last_commit": "2026-11-28T01:38:13Z",
                     "open_issues": 0,
                     "owner": "baneido",
                     "repo": "jp-pii-detector",
@@ -23360,7 +23360,7 @@
                     "open_issues": 3,
                     "owner": "greymd",
                     "repo": "ojichat",
-                    "stars": 1279,
+                    "stars": 1280,
                     "topics": [
                       "golang-cli",
                       "joke"
@@ -23404,7 +23404,7 @@
                     "id": 1266302957,
                     "language": "Go",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T02:52:46Z",
+                    "last_commit": "2026-11-28T01:38:13Z",
                     "open_issues": 0,
                     "owner": "baneido",
                     "repo": "jp-pii-detector",
@@ -23473,7 +23473,7 @@
                 "open_issues": 17,
                 "owner": "WorksApplications",
                 "repo": "Sudachi",
-                "stars": 1042,
+                "stars": 1044,
                 "topics": [
                   "morphological-analysis",
                   "nlp-library",
@@ -23572,7 +23572,7 @@
                 "open_issues": 17,
                 "owner": "WorksApplications",
                 "repo": "Sudachi",
-                "stars": 1042,
+                "stars": 1044,
                 "topics": [
                   "morphological-analysis",
                   "nlp-library",
@@ -26034,7 +26034,7 @@
             "open_issues": 32,
             "owner": "uezo",
             "repo": "ChatdollKit",
-            "stars": 1288,
+            "stars": 1287,
             "topics": [
               "3d-model",
               "ai-companion",
@@ -26083,7 +26083,7 @@
             "id": 646174248,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T11:57:19Z",
+            "last_commit": "2026-11-28T07:59:13Z",
             "open_issues": 8,
             "owner": "uezo",
             "repo": "aiavatarkit",
@@ -26611,7 +26611,7 @@
             "open_issues": 32,
             "owner": "uezo",
             "repo": "ChatdollKit",
-            "stars": 1288,
+            "stars": 1287,
             "topics": [
               "3d-model",
               "ai-companion",
@@ -26872,7 +26872,7 @@
             "id": 646174248,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T11:57:19Z",
+            "last_commit": "2026-11-28T07:59:13Z",
             "open_issues": 8,
             "owner": "uezo",
             "repo": "aiavatarkit",
@@ -27088,11 +27088,11 @@
             "id": 1395172468,
             "language": "C#",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T22:49:15Z",
-            "open_issues": 382,
+            "last_commit": "2026-11-28T22:06:05Z",
+            "open_issues": 331,
             "owner": "yksr-melt",
             "repo": "Meltype",
-            "stars": 1711,
+            "stars": 1715,
             "topics": [
               "ime",
               "japanese",
@@ -27116,10 +27116,10 @@
             "language": "Swift",
             "license": "MIT",
             "last_commit": "2026-11-22T15:07:59Z",
-            "open_issues": 36,
+            "open_issues": 35,
             "owner": "azooKey",
             "repo": "azooKey-Desktop",
-            "stars": 1117,
+            "stars": 1118,
             "topics": [
               "azookey",
               "ime",
@@ -27187,7 +27187,7 @@
             "open_issues": 32,
             "owner": "azooKey",
             "repo": "azooKey",
-            "stars": 817,
+            "stars": 821,
             "topics": [
               "azookey",
               "ime",
@@ -27216,10 +27216,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T12:31:34Z",
-            "open_issues": 24,
+            "open_issues": 25,
             "owner": "togatoga",
             "repo": "karukan",
-            "stars": 806,
+            "stars": 805,
             "topics": [
               "fcitx5",
               "ime",
@@ -27371,8 +27371,8 @@
             "id": 696033236,
             "language": "Kotlin",
             "license": "MIT",
-            "last_commit": "2026-11-27T23:08:22Z",
-            "open_issues": 38,
+            "last_commit": "2026-11-28T20:06:09Z",
+            "open_issues": 39,
             "owner": "KazumaProject",
             "repo": "JapaneseKeyboard",
             "stars": 377,
@@ -27395,11 +27395,11 @@
             "id": 696075636,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T14:43:45Z",
+            "last_commit": "2026-11-28T20:07:15Z",
             "open_issues": 0,
             "owner": "yomidevs",
             "repo": "jmdict-yomitan",
-            "stars": 334,
+            "stars": 335,
             "topics": [
               "dictionary",
               "japanese",
@@ -27425,8 +27425,8 @@
             "id": 409931049,
             "language": "Swift",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T13:25:24Z",
-            "open_issues": 14,
+            "last_commit": "2026-11-28T15:28:29Z",
+            "open_issues": 13,
             "owner": "mtgto",
             "repo": "macSKK",
             "stars": 322,
@@ -27478,7 +27478,7 @@
             "language": "Swift",
             "license": "MIT",
             "last_commit": "2026-03-07T04:01:09Z",
-            "open_issues": 24,
+            "open_issues": 26,
             "owner": "7ka-Hiira",
             "repo": "hazkey",
             "stars": 257,
@@ -27507,8 +27507,8 @@
             "id": 669533784,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-11-23T07:07:39Z",
-            "open_issues": 15,
+            "last_commit": "2026-11-28T16:27:42Z",
+            "open_issues": 16,
             "owner": "azooKey",
             "repo": "AzooKeyKanaKanjiConverter",
             "stars": 182,
@@ -27618,7 +27618,7 @@
             "open_issues": 54,
             "owner": "obfusk",
             "repo": "jiten",
-            "stars": 133,
+            "stars": 134,
             "topics": [
               "android",
               "audio",
@@ -27904,7 +27904,7 @@
             "id": 755454455,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-27T00:11:33Z",
+            "last_commit": "2026-11-28T00:11:53Z",
             "open_issues": 0,
             "owner": "MarvNC",
             "repo": "pixiv-yomitan",
@@ -28325,7 +28325,7 @@
             "open_issues": 0,
             "owner": "utuhiro78",
             "repo": "mozcdic-ut-personal-names",
-            "stars": 29,
+            "stars": 30,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
@@ -28371,7 +28371,7 @@
             "open_issues": 0,
             "owner": "utuhiro78",
             "repo": "mozcdic-ut-place-names",
-            "stars": 26,
+            "stars": 27,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
@@ -28392,6 +28392,27 @@
             "open_issues": 0,
             "owner": "kiyoka",
             "repo": "sekka",
+            "stars": 26,
+            "topics": []
+          },
+          "first_seen": "2026-08-29T00:35:22.918Z"
+        },
+        {
+          "node_type": "item",
+          "title": "mozcdic-ut-sudachidict",
+          "description": "A dictionary converted from SudachiDict for Mozc.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A dictionary converted from SudachiDict for Mozc.",
+            "homepage": null,
+            "id": 589187880,
+            "language": null,
+            "license": "NOASSERTION",
+            "last_commit": "2026-10-16T01:52:17Z",
+            "open_issues": 0,
+            "owner": "utuhiro78",
+            "repo": "mozcdic-ut-sudachidict",
             "stars": 26,
             "topics": []
           },
@@ -28439,27 +28460,6 @@
               "dictionary",
               "hololive"
             ]
-          },
-          "first_seen": "2026-08-29T00:35:22.918Z"
-        },
-        {
-          "node_type": "item",
-          "title": "mozcdic-ut-sudachidict",
-          "description": "A dictionary converted from SudachiDict for Mozc.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A dictionary converted from SudachiDict for Mozc.",
-            "homepage": null,
-            "id": 589187880,
-            "language": null,
-            "license": "NOASSERTION",
-            "last_commit": "2026-10-16T01:52:17Z",
-            "open_issues": 0,
-            "owner": "utuhiro78",
-            "repo": "mozcdic-ut-sudachidict",
-            "stars": 25,
-            "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
         },
@@ -28834,7 +28834,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-26T22:51:07Z",
-            "open_issues": 7,
+            "open_issues": 11,
             "owner": "KazumaProject",
             "repo": "kotlin-kana-kanji-converter",
             "stars": 7,
@@ -29873,11 +29873,11 @@
             "id": 696075636,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T14:43:45Z",
+            "last_commit": "2026-11-28T20:07:15Z",
             "open_issues": 0,
             "owner": "yomidevs",
             "repo": "jmdict-yomitan",
-            "stars": 334,
+            "stars": 335,
             "topics": [
               "dictionary",
               "japanese",
@@ -29928,7 +29928,7 @@
             "open_issues": 54,
             "owner": "obfusk",
             "repo": "jiten",
-            "stars": 133,
+            "stars": 134,
             "topics": [
               "android",
               "audio",
@@ -29966,7 +29966,7 @@
             "id": 755454455,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-27T00:11:33Z",
+            "last_commit": "2026-11-28T00:11:53Z",
             "open_issues": 0,
             "owner": "MarvNC",
             "repo": "pixiv-yomitan",
@@ -30243,7 +30243,7 @@
             "open_issues": 32,
             "owner": "azooKey",
             "repo": "azooKey",
-            "stars": 817,
+            "stars": 821,
             "topics": [
               "azookey",
               "ime",
@@ -30272,10 +30272,10 @@
             "language": "Swift",
             "license": "MIT",
             "last_commit": "2026-11-22T15:07:59Z",
-            "open_issues": 36,
+            "open_issues": 35,
             "owner": "azooKey",
             "repo": "azooKey-Desktop",
-            "stars": 1117,
+            "stars": 1118,
             "topics": [
               "azookey",
               "ime",
@@ -30300,7 +30300,7 @@
             "language": "Swift",
             "license": "MIT",
             "last_commit": "2026-03-07T04:01:09Z",
-            "open_issues": 24,
+            "open_issues": 26,
             "owner": "7ka-Hiira",
             "repo": "hazkey",
             "stars": 257,
@@ -30333,7 +30333,7 @@
             "open_issues": 0,
             "owner": "utuhiro78",
             "repo": "mozcdic-ut-place-names",
-            "stars": 26,
+            "stars": 27,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
@@ -30350,8 +30350,8 @@
             "id": 669533784,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-11-23T07:07:39Z",
-            "open_issues": 15,
+            "last_commit": "2026-11-28T16:27:42Z",
+            "open_issues": 16,
             "owner": "azooKey",
             "repo": "AzooKeyKanaKanjiConverter",
             "stars": 182,
@@ -30518,7 +30518,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-26T22:51:07Z",
-            "open_issues": 7,
+            "open_issues": 11,
             "owner": "KazumaProject",
             "repo": "kotlin-kana-kanji-converter",
             "stars": 7,
@@ -30686,8 +30686,8 @@
             "id": 409931049,
             "language": "Swift",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T13:25:24Z",
-            "open_issues": 14,
+            "last_commit": "2026-11-28T15:28:29Z",
+            "open_issues": 13,
             "owner": "mtgto",
             "repo": "macSKK",
             "stars": 322,
@@ -30884,7 +30884,7 @@
             "open_issues": 0,
             "owner": "utuhiro78",
             "repo": "mozcdic-ut-personal-names",
-            "stars": 29,
+            "stars": 30,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
@@ -30905,7 +30905,7 @@
             "open_issues": 0,
             "owner": "utuhiro78",
             "repo": "mozcdic-ut-sudachidict",
-            "stars": 25,
+            "stars": 26,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
@@ -31018,10 +31018,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T12:31:34Z",
-            "open_issues": 24,
+            "open_issues": 25,
             "owner": "togatoga",
             "repo": "karukan",
-            "stars": 806,
+            "stars": 805,
             "topics": [
               "fcitx5",
               "ime",
@@ -31157,8 +31157,8 @@
             "id": 696033236,
             "language": "Kotlin",
             "license": "MIT",
-            "last_commit": "2026-11-27T23:08:22Z",
-            "open_issues": 38,
+            "last_commit": "2026-11-28T20:06:09Z",
+            "open_issues": 39,
             "owner": "KazumaProject",
             "repo": "JapaneseKeyboard",
             "stars": 377,
@@ -31261,11 +31261,11 @@
             "id": 1395172468,
             "language": "C#",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T22:49:15Z",
-            "open_issues": 382,
+            "last_commit": "2026-11-28T22:06:05Z",
+            "open_issues": 331,
             "owner": "yksr-melt",
             "repo": "Meltype",
-            "stars": 1711,
+            "stars": 1715,
             "topics": [
               "ime",
               "japanese",
@@ -32312,7 +32312,7 @@
                 "open_issues": 0,
                 "owner": "1never",
                 "repo": "open2ch-dialogue-corpus",
-                "stars": 103,
+                "stars": 104,
                 "topics": [
                   "corpus",
                   "datasets",
@@ -32617,7 +32617,7 @@
                 "open_issues": 0,
                 "owner": "1never",
                 "repo": "open2ch-dialogue-corpus",
-                "stars": 103,
+                "stars": 104,
                 "topics": [
                   "corpus",
                   "datasets",
@@ -33588,7 +33588,7 @@
                     "id": 113324715,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T22:25:43Z",
+                    "last_commit": "2026-11-28T15:46:05Z",
                     "open_issues": 0,
                     "owner": "yamachig",
                     "repo": "Lawtext",
@@ -33928,7 +33928,7 @@
                     "open_issues": 0,
                     "owner": "japanese-law-analysis",
                     "repo": "data_set",
-                    "stars": 54,
+                    "stars": 55,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -35035,7 +35035,7 @@
                     "id": 474831645,
                     "language": null,
                     "license": null,
-                    "last_commit": "2026-11-27T22:55:11Z",
+                    "last_commit": "2026-11-28T21:55:07Z",
                     "open_issues": 0,
                     "owner": "kissge",
                     "repo": "elaws-history",
@@ -36122,6 +36122,34 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "adlib",
+                  "description": "ADLIB: Japanese ASR benchmark framework with language-aware evaluation",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "ADLIB: Japanese ASR benchmark framework with language-aware evaluation",
+                    "homepage": null,
+                    "id": 1209921758,
+                    "language": "Python",
+                    "license": "Apache-2.0",
+                    "last_commit": "2026-04-13T23:16:22Z",
+                    "open_issues": 0,
+                    "owner": "holotherapper",
+                    "repo": "adlib",
+                    "stars": 4,
+                    "topics": [
+                      "asr",
+                      "benchmark",
+                      "evaluation",
+                      "japanese",
+                      "python",
+                      "speech-recognition"
+                    ]
+                  },
+                  "first_seen": "2026-09-28T22:07:34.045Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "anlp-jp-history",
                   "description": "言語処理学会年次大会講演の全リスト・機械可読版など",
                   "children": [],
@@ -36391,34 +36419,6 @@
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "adlib",
-                  "description": "ADLIB: Japanese ASR benchmark framework with language-aware evaluation",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "ADLIB: Japanese ASR benchmark framework with language-aware evaluation",
-                    "homepage": null,
-                    "id": 1209921758,
-                    "language": "Python",
-                    "license": "Apache-2.0",
-                    "last_commit": "2026-04-13T23:16:22Z",
-                    "open_issues": 0,
-                    "owner": "holotherapper",
-                    "repo": "adlib",
-                    "stars": 3,
-                    "topics": [
-                      "asr",
-                      "benchmark",
-                      "evaluation",
-                      "japanese",
-                      "python",
-                      "speech-recognition"
-                    ]
-                  },
-                  "first_seen": "2026-09-28T22:07:34.045Z"
                 },
                 {
                   "node_type": "item",
@@ -38589,7 +38589,7 @@
                     "open_issues": 0,
                     "owner": "japanese-law-analysis",
                     "repo": "data_set",
-                    "stars": 54,
+                    "stars": 55,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -39668,7 +39668,7 @@
                     "id": 113324715,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T22:25:43Z",
+                    "last_commit": "2026-11-28T15:46:05Z",
                     "open_issues": 0,
                     "owner": "yamachig",
                     "repo": "Lawtext",
@@ -39836,7 +39836,7 @@
                     "id": 474831645,
                     "language": null,
                     "license": null,
-                    "last_commit": "2026-11-27T22:55:11Z",
+                    "last_commit": "2026-11-28T21:55:07Z",
                     "open_issues": 0,
                     "owner": "kissge",
                     "repo": "elaws-history",
@@ -41690,7 +41690,7 @@
                     "open_issues": 0,
                     "owner": "holotherapper",
                     "repo": "adlib",
-                    "stars": 3,
+                    "stars": 4,
                     "topics": [
                       "asr",
                       "benchmark",
@@ -43381,8 +43381,8 @@
             "id": 664157329,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T12:36:20Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-28T05:32:11Z",
+            "open_issues": 0,
             "owner": "llm-jp",
             "repo": "awesome-japanese-llm",
             "stars": 1449,
@@ -43664,8 +43664,8 @@
             "id": 664157329,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T12:36:20Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-28T05:32:11Z",
+            "open_issues": 0,
             "owner": "llm-jp",
             "repo": "awesome-japanese-llm",
             "stars": 1449,
@@ -43712,7 +43712,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2023-09-25T15:36:33Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "vaaaaanquish",
             "repo": "Awesome-Rust-MachineLearning",
             "stars": 2265,
@@ -43761,7 +43761,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:05:55.540Z",
+    "last_updated": "2026-11-28T22:30:51.060Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Japanese natural language processing (NLP): Python libraries, LLMs, dictionaries, corpora, and datasets. Includes Claude Code and Codex skills to search resources.",
@@ -43773,7 +43773,7 @@
       "open_issues": 4,
       "owner": "taishi-i",
       "repo": "awesome-japanese-nlp-resources",
-      "stars": 1033,
+      "stars": 1034,
       "topics": [
         "agent-skills",
         "awesome",
