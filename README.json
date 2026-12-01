@@ -1,75 +1,28 @@
 {
   "items": [
     {
-      "description": "Corpus\nPython\nUpdated on Nov 26, 2026",
+      "description": "Python\nUpdated on Dec 01, 2026",
       "items": [
         {
           "node_type": "item",
-          "title": "cadel",
-          "description": "CADEL: Corpus of Administrative Web Documents for Japanese Entity Linking (Version 1.0)",
+          "title": "shaberi",
+          "description": "Lightblue LLM Eval Framework: tengu, elyza100, ja-mtbench, rakuda",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": null,
+            "description": "Lightblue LLM Eval Framework: tengu, elyza100, ja-mtbench, rakuda",
             "homepage": null,
-            "id": 917960852,
-            "language": "Python",
-            "license": "NOASSERTION",
-            "last_commit": "2026-04-03T02:39:42Z",
-            "open_issues": 0,
-            "owner": "shigashiyama",
-            "repo": "cadel",
-            "stars": 2,
-            "topics": []
-          },
-          "first_seen": "2026-11-24T02:56:39.215Z"
-        },
-        {
-          "node_type": "item",
-          "title": "JaFaithSum",
-          "description": "A Japanese Faithfulness Evaluation Dataset for LLM Summarization",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1215297796,
-            "language": "Python",
-            "license": null,
-            "last_commit": "2026-04-27T23:26:48Z",
-            "open_issues": 0,
-            "owner": "SDS-NLP",
-            "repo": "JaFaithSum",
-            "stars": 0,
-            "topics": []
-          },
-          "first_seen": "2026-11-24T02:56:39.215Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Haas-ASR",
-          "description": "Inference code for Haas, fast and accurate Japanese speech recognition",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Inference code for Haas, fast and accurate Japanese speech recognition",
-            "homepage": "https://huggingface.co/third-intelligence/Haas-ja-v1.0",
-            "id": 1429346946,
-            "language": "Python",
+            "id": 801871389,
+            "language": "HTML",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-30T11:35:57Z",
-            "open_issues": 2,
-            "owner": "third-intelligence",
-            "repo": "Haas-ASR",
-            "stars": 51,
-            "topics": [
-              "asr",
-              "japanese",
-              "speech-recognition",
-              "speech-to-text"
-            ]
+            "last_commit": "2026-04-29T19:01:46Z",
+            "open_issues": 10,
+            "owner": "shisa-ai",
+            "repo": "shaberi",
+            "stars": 21,
+            "topics": []
           },
-          "first_seen": "2026-11-24T02:56:39.215Z"
+          "first_seen": "2026-12-01T07:00:37.985Z"
         },
         {
           "node_type": "item",
@@ -84,7 +37,7 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-24T17:16:47Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "DameNianch",
             "repo": "openif",
             "stars": 0,
@@ -258,7 +211,7 @@
                 "open_issues": 33,
                 "owner": "WorksApplications",
                 "repo": "sudachi.rs",
-                "stars": 493,
+                "stars": 495,
                 "topics": [
                   "morphological-analysis",
                   "nlp-libary",
@@ -467,8 +420,8 @@
                 "id": 392015335,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-13T21:48:00Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-01T02:55:40Z",
+                "open_issues": 4,
                 "owner": "ku-nlp",
                 "repo": "rhoknp",
                 "stars": 40,
@@ -615,7 +568,7 @@
             {
               "node_type": "item",
               "title": "🔗 sudachi.rs",
-              "description": "📥 334k 📦 78M ⭐ 491 🟢 october",
+              "description": "📥 371k 📦 78M ⭐ 494 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -628,7 +581,7 @@
                 "open_issues": 33,
                 "owner": "WorksApplications",
                 "repo": "sudachi.rs",
-                "stars": 493,
+                "stars": 495,
                 "topics": [
                   "morphological-analysis",
                   "nlp-libary",
@@ -645,7 +598,7 @@
             {
               "node_type": "item",
               "title": "🔗 Janome",
-              "description": "📥 76k 📦 14M ⭐ 921 🟢 november",
+              "description": "📥 71k 📦 14M ⭐ 921 🟢 last friday",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -670,7 +623,7 @@
             {
               "node_type": "item",
               "title": "🔗 mecab-python3",
-              "description": "📥 183k 📦 43M ⭐ 579 🔴 november 2025",
+              "description": "📥 177k 📦 44M ⭐ 579 🔴 november 2025",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -691,7 +644,7 @@
             {
               "node_type": "item",
               "title": "🔗 mecab",
-              "description": "📥 58k 📦 4M ⭐ 274 🔴 october 2024",
+              "description": "📥 60k 📦 4M ⭐ 274 🔴 october 2024",
               "children": [],
               "repo_info": {
                 "archived": true,
@@ -718,7 +671,7 @@
             {
               "node_type": "item",
               "title": "🔗 fugashi",
-              "description": "📥 228k 📦 20M ⭐ 537 🔴 october 2025",
+              "description": "📥 290k 📦 20M ⭐ 538 🔴 october 2025",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -745,7 +698,7 @@
             {
               "node_type": "item",
               "title": "🔗 nagisa",
-              "description": "📥 65k 📦 11M ⭐ 425 🟢 november",
+              "description": "📥 57k 📦 11M ⭐ 425 🟢 november",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -774,7 +727,7 @@
             {
               "node_type": "item",
               "title": "🔗 pyknp",
-              "description": "📥 626 📦 3M ⭐ 93 🟡 january",
+              "description": "📥 776 📦 3M ⭐ 93 🟡 january",
               "children": [],
               "repo_info": {
                 "archived": true,
@@ -801,7 +754,7 @@
             {
               "node_type": "item",
               "title": "🔗 Mykytea-python",
-              "description": "📥 1k 📦 599k ⭐ 36 🟢 november",
+              "description": "📥 1k 📦 600k ⭐ 36 🟢 november",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -822,7 +775,7 @@
             {
               "node_type": "item",
               "title": "🔗 konoha",
-              "description": "📥 25k 📦 7M ⭐ 265 🟢 november",
+              "description": "📥 14k 📦 7M ⭐ 265 🟢 november",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -853,7 +806,7 @@
             {
               "node_type": "item",
               "title": "🔗 natto-py",
-              "description": "📥 3k 📦 34M ⭐ 95 🔴 november 2023",
+              "description": "📥 2k 📦 34M ⭐ 95 🔴 november 2023",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -874,7 +827,7 @@
             {
               "node_type": "item",
               "title": "🔗 rakutenma-python",
-              "description": "📥 14 📦 28k ⭐ 23 🔴 may 2017",
+              "description": "📥 18 📦 28k ⭐ 23 🔴 may 2017",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -903,7 +856,7 @@
             {
               "node_type": "item",
               "title": "🔗 python-vaporetto",
-              "description": "📥 329 📦 195k ⭐ 22 🟡 may",
+              "description": "📥 435 📦 196k ⭐ 22 🟡 may",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -934,7 +887,7 @@
             {
               "node_type": "item",
               "title": "🔗 dango",
-              "description": "📥 50 📦 28k ⭐ 26 🔴 november 2021",
+              "description": "📥 26 📦 28k ⭐ 26 🔴 november 2021",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -962,7 +915,7 @@
             {
               "node_type": "item",
               "title": "🔗 rhoknp",
-              "description": "📥 11k 📦 2M ⭐ 40 🟢 october",
+              "description": "📥 9k 📦 2M ⭐ 40 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -971,8 +924,8 @@
                 "id": 392015335,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-13T21:48:00Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-01T02:55:40Z",
+                "open_issues": 4,
                 "owner": "ku-nlp",
                 "repo": "rhoknp",
                 "stars": 40,
@@ -989,7 +942,7 @@
             {
               "node_type": "item",
               "title": "🔗 python-vibrato",
-              "description": "📥 320 📦 130k ⭐ 46 🟡 may",
+              "description": "📥 446 📦 130k ⭐ 46 🟡 may",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1016,7 +969,7 @@
             {
               "node_type": "item",
               "title": "🔗 jagger-python",
-              "description": "📥 2k 📦 346k ⭐ 13 🔴 march 2024",
+              "description": "📥 2k 📦 348k ⭐ 13 🔴 march 2024",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1145,8 +1098,8 @@
                 "id": 407694835,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-09-01T06:16:23Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-30T23:38:05Z",
+                "open_issues": 2,
                 "owner": "KoichiYasuoka",
                 "repo": "esupar",
                 "stars": 56,
@@ -1267,7 +1220,7 @@
                 "id": 340785843,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-08-31T15:31:56Z",
+                "last_commit": "2026-12-01T00:00:47Z",
                 "open_issues": 1,
                 "owner": "KoichiYasuoka",
                 "repo": "SuPar-UniDic",
@@ -1367,7 +1320,7 @@
             {
               "node_type": "item",
               "title": "🔗 ginza",
-              "description": "📥 15k 📦 3M ⭐ 878 🟢 november",
+              "description": "📥 17k 📦 3M ⭐ 879 🟢 november",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1388,7 +1341,7 @@
             {
               "node_type": "item",
               "title": "🔗 cabocha",
-              "description": "📥 47 📦 56k ⭐ 7 🔴 august 2022",
+              "description": "📥 81 📦 57k ⭐ 7 🔴 august 2022",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1409,7 +1362,7 @@
             {
               "node_type": "item",
               "title": "🔗 UniDic2UD",
-              "description": "📥 255 📦 343k ⭐ 38 🟡 december 2025",
+              "description": "📥 262 📦 343k ⭐ 38 🟡 december 2025",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1434,7 +1387,7 @@
             {
               "node_type": "item",
               "title": "🔗 camphr",
-              "description": "📥 472 📦 282k ⭐ 336 🔴 august 2021",
+              "description": "📥 337 📦 283k ⭐ 336 🔴 august 2021",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1458,7 +1411,7 @@
             {
               "node_type": "item",
               "title": "🔗 SuPar-UniDic",
-              "description": "📥 420 📦 126k ⭐ 21 🟡 august",
+              "description": "📥 147 📦 127k ⭐ 21 🟡 august",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1467,7 +1420,7 @@
                 "id": 340785843,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-08-31T15:31:56Z",
+                "last_commit": "2026-12-01T00:00:47Z",
                 "open_issues": 1,
                 "owner": "KoichiYasuoka",
                 "repo": "SuPar-UniDic",
@@ -1483,7 +1436,7 @@
             {
               "node_type": "item",
               "title": "🔗 depccg",
-              "description": "📥 208 📦 53k ⭐ 105 🟡 august",
+              "description": "📥 73 📦 53k ⭐ 105 🟡 august",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1530,7 +1483,7 @@
             {
               "node_type": "item",
               "title": "🔗 esupar",
-              "description": "📥 729 📦 190k ⭐ 56 🟢 september",
+              "description": "📥 456 📦 191k ⭐ 56 🟢 september",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1539,8 +1492,8 @@
                 "id": 407694835,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-09-01T06:16:23Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-30T23:38:05Z",
+                "open_issues": 2,
                 "owner": "KoichiYasuoka",
                 "repo": "esupar",
                 "stars": 56,
@@ -1564,7 +1517,7 @@
             {
               "node_type": "item",
               "title": "🔗 yomikata",
-              "description": "📥 39 📦 51k ⭐ 37 🔴 october 2023",
+              "description": "📥 32 📦 51k ⭐ 37 🔴 october 2023",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1585,7 +1538,7 @@
             {
               "node_type": "item",
               "title": "🔗 jdepp-python",
-              "description": "📥 2k 📦 327k ⭐ 4 🔴 february 2024",
+              "description": "📥 2k 📦 329k ⭐ 4 🔴 february 2024",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1648,7 +1601,7 @@
             {
               "node_type": "item",
               "title": "🔗 jdeppy",
-              "description": "📥 32 📦 12k ⭐ 3 🔴 february 2022",
+              "description": "📥 31 📦 12k ⭐ 3 🔴 february 2022",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2101,7 +2054,7 @@
             {
               "node_type": "item",
               "title": "🔗 pykakasi",
-              "description": "📥 713k 📦 46M ⭐ 467 🟡 july",
+              "description": "📥 571k 📦 46M ⭐ 467 🟡 july",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2128,7 +2081,7 @@
             {
               "node_type": "item",
               "title": "🔗 cutlet",
-              "description": "📥 29k 📦 2M ⭐ 387 🟢 november",
+              "description": "📥 35k 📦 2M ⭐ 387 🟢 november",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2153,7 +2106,7 @@
             {
               "node_type": "item",
               "title": "🔗 alphabet2kana",
-              "description": "📥 86 📦 66k ⭐ 15 🟡 february",
+              "description": "📥 187 📦 66k ⭐ 15 🟡 february",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2201,7 +2154,7 @@
             {
               "node_type": "item",
               "title": "🔗 mozcpy",
-              "description": "📥 509 📦 25k ⭐ 49 🟢 october",
+              "description": "📥 393 📦 25k ⭐ 49 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2228,7 +2181,7 @@
             {
               "node_type": "item",
               "title": "🔗 jamorasep",
-              "description": "📥 384 📦 13k ⭐ 11 🟡 february",
+              "description": "📥 152 📦 13k ⭐ 11 🟡 february",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2273,7 +2226,7 @@
             {
               "node_type": "item",
               "title": "🔗 jntajis-python",
-              "description": "📥 1k 📦 157k ⭐ 21 🟡 march",
+              "description": "📥 1k 📦 158k ⭐ 21 🟡 march",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2306,7 +2259,7 @@
             {
               "node_type": "item",
               "title": "🔗 wiredify",
-              "description": "📥 44 📦 7k ⭐ 3 🟡 december 2025",
+              "description": "📥 37 📦 7k ⭐ 3 🟡 december 2025",
               "children": [],
               "repo_info": {
                 "archived": true,
@@ -2327,7 +2280,7 @@
             {
               "node_type": "item",
               "title": "🔗 mecab-text-cleaner",
-              "description": "📥 29 📦 5k ⭐ 7 🟢 september",
+              "description": "📥 54 📦 5k ⭐ 7 🟢 september",
               "children": [],
               "repo_info": {
                 "archived": true,
@@ -2366,7 +2319,7 @@
             {
               "node_type": "item",
               "title": "🔗 Jusho",
-              "description": "📥 349 📦 73k ⭐ 12 🔴 june 2024",
+              "description": "📥 551 📦 74k ⭐ 12 🔴 june 2024",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2392,7 +2345,7 @@
             {
               "node_type": "item",
               "title": "🔗 yurenizer",
-              "description": "📥 68 📦 23k ⭐ 6 🟢 october",
+              "description": "📥 75 📦 23k ⭐ 6 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2413,7 +2366,7 @@
             {
               "node_type": "item",
               "title": "🔗 e2k",
-              "description": "📥 735 📦 49k ⭐ 21 🟢 october",
+              "description": "📥 916 📦 50k ⭐ 21 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2434,7 +2387,7 @@
             {
               "node_type": "item",
               "title": "🔗 alkana.py",
-              "description": "📥 1k 📦 89k ⭐ 35 🔴 october 2021",
+              "description": "📥 1k 📦 91k ⭐ 35 🔴 october 2021",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2479,7 +2432,7 @@
             {
               "node_type": "item",
               "title": "🔗 kanjiconv",
-              "description": "📥 3k 📦 47k ⭐ 21 🟢 october",
+              "description": "📥 2k 📦 49k ⭐ 21 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2500,7 +2453,7 @@
             {
               "node_type": "item",
               "title": "🔗 kanjize",
-              "description": "📥 29k 📦 2M ⭐ 70 🔴 june 2025",
+              "description": "📥 22k 📦 2M ⭐ 70 🔴 june 2025",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2734,7 +2687,7 @@
             {
               "node_type": "item",
               "title": "🔗 neologdn",
-              "description": "📥 23k 📦 2M ⭐ 290 🟡 may",
+              "description": "📥 19k 📦 2M ⭐ 290 🟡 may",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2761,7 +2714,7 @@
             {
               "node_type": "item",
               "title": "🔗 jaconv",
-              "description": "📥 1M 📦 93M ⭐ 349 🟡 february",
+              "description": "📥 904k 📦 94M ⭐ 349 🟡 february",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2791,7 +2744,7 @@
             {
               "node_type": "item",
               "title": "🔗 mojimoji",
-              "description": "📥 73k 📦 14M ⭐ 154 🔴 january 2024",
+              "description": "📥 81k 📦 14M ⭐ 154 🔴 january 2024",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2858,7 +2811,7 @@
             {
               "node_type": "item",
               "title": "🔗 utsuho",
-              "description": "📥 124 📦 27k ⭐ 5 🟡 march",
+              "description": "📥 139 📦 27k ⭐ 5 🟡 march",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2908,7 +2861,7 @@
             {
               "node_type": "item",
               "title": "🔗 kairyou",
-              "description": "📥 244 📦 36k ⭐ 6 🟢 november",
+              "description": "📥 190 📦 36k ⭐ 6 🟢 november",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2951,11 +2904,11 @@
                 "id": 429243895,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T09:08:13Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-30T00:37:17Z",
+                "open_issues": 7,
                 "owner": "google",
                 "repo": "budoux",
-                "stars": 1812,
+                "stars": 1814,
                 "topics": [
                   "javascript",
                   "machine-learning",
@@ -3168,7 +3121,7 @@
             {
               "node_type": "item",
               "title": "🔗 bunkai",
-              "description": "📥 312 📦 126k ⭐ 201 🔴 august 2023",
+              "description": "📥 275 📦 126k ⭐ 201 🔴 august 2023",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3194,7 +3147,7 @@
             {
               "node_type": "item",
               "title": "🔗 japanese-sentence-breaker",
-              "description": "📥 20 📦 7k ⭐ 14 🔴 february 2021",
+              "description": "📥 26 📦 7k ⭐ 14 🔴 february 2021",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3218,7 +3171,7 @@
             {
               "node_type": "item",
               "title": "🔗 sengiri",
-              "description": "📥 22 📦 140k ⭐ 24 🔴 november 2025",
+              "description": "📥 30 📦 140k ⭐ 24 🔴 november 2025",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3244,7 +3197,7 @@
             {
               "node_type": "item",
               "title": "🔗 budoux",
-              "description": "📥 63k 📦 1M ⭐ 1.8k 🟢 last friday",
+              "description": "📥 93k 📦 1M ⭐ 1.8k 🟢 yesterday",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3253,11 +3206,11 @@
                 "id": 429243895,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T09:08:13Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-30T00:37:17Z",
+                "open_issues": 7,
                 "owner": "google",
                 "repo": "budoux",
-                "stars": 1812,
+                "stars": 1814,
                 "topics": [
                   "javascript",
                   "machine-learning",
@@ -3270,7 +3223,7 @@
             {
               "node_type": "item",
               "title": "🔗 ja_sentence_segmenter",
-              "description": "📥 5k 📦 312k ⭐ 76 🟢 october",
+              "description": "📥 5k 📦 318k ⭐ 76 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3297,7 +3250,7 @@
             {
               "node_type": "item",
               "title": "🔗 hasami",
-              "description": "📥 469 📦 49k ⭐ 6 🔴 february 2021",
+              "description": "📥 340 📦 50k ⭐ 6 🔴 february 2021",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3325,7 +3278,7 @@
             {
               "node_type": "item",
               "title": "🔗 kuzukiri",
-              "description": "📥 79 📦 31k ⭐ 6 🔴 june 2025",
+              "description": "📥 94 📦 31k ⭐ 6 🔴 june 2025",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3371,7 +3324,7 @@
             {
               "node_type": "item",
               "title": "🔗 fast-bunkai",
-              "description": "📥 80 📦 11k ⭐ 77 🔴 october 2025",
+              "description": "📥 96 📦 11k ⭐ 77 🔴 october 2025",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3538,7 +3491,7 @@
             {
               "node_type": "item",
               "title": "🔗 oseti",
-              "description": "📥 129 📦 178k ⭐ 99 🔴 august 2025",
+              "description": "📥 216 📦 178k ⭐ 100 🔴 august 2025",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3564,7 +3517,7 @@
             {
               "node_type": "item",
               "title": "🔗 negapoji",
-              "description": "- - ⭐ 152 🔴 august 2017",
+              "description": "- - ⭐ 153 🔴 august 2017",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3588,7 +3541,7 @@
             {
               "node_type": "item",
               "title": "🔗 pymlask",
-              "description": "📥 60 📦 68k ⭐ 119 🔴 july 2024",
+              "description": "📥 73 📦 68k ⭐ 120 🔴 july 2024",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3616,7 +3569,7 @@
             {
               "node_type": "item",
               "title": "🔗 asari",
-              "description": "📥 45 📦 84k ⭐ 153 🔴 october 2022",
+              "description": "📥 107 📦 84k ⭐ 153 🔴 october 2022",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3641,7 +3594,7 @@
             {
               "node_type": "item",
               "title": "🔗 kotobacore",
-              "description": "📥 119 📦 7k ⭐ 1 🟢 september",
+              "description": "📥 106 📦 7k ⭐ 2 🟢 september",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3691,8 +3644,8 @@
                 "id": 999234565,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T16:42:59Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-30T09:54:04Z",
+                "open_issues": 1,
                 "owner": "pfnet",
                 "repo": "plamo-translate-cli",
                 "stars": 365,
@@ -3871,7 +3824,7 @@
             {
               "node_type": "item",
               "title": "🔗 plamo-translate-cli",
-              "description": "📥 95 📦 7k ⭐ 367 🟢 november",
+              "description": "📥 76 📦 8k ⭐ 365 🟢 today",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3880,8 +3833,8 @@
                 "id": 999234565,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T16:42:59Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-30T09:54:04Z",
+                "open_issues": 1,
                 "owner": "pfnet",
                 "repo": "plamo-translate-cli",
                 "stars": 365,
@@ -4157,7 +4110,7 @@
             {
               "node_type": "item",
               "title": "🔗 noyaki",
-              "description": "📥 185 📦 26k ⭐ 5 🔴 august 2022",
+              "description": "📥 465 📦 26k ⭐ 5 🔴 august 2022",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -4220,7 +4173,7 @@
             {
               "node_type": "item",
               "title": "🔗 pygeonlp",
-              "description": "📥 339 📦 33k ⭐ 22 🟡 march",
+              "description": "📥 351 📦 33k ⭐ 22 🟡 march",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -4327,7 +4280,7 @@
                 "open_issues": 43,
                 "owner": "kha-white",
                 "repo": "manga-ocr",
-                "stars": 2841,
+                "stars": 2842,
                 "topics": [
                   "comics",
                   "computer-vision",
@@ -4353,10 +4306,10 @@
                 "language": "HTML",
                 "license": "GPL-3.0",
                 "last_commit": "2026-07-20T07:18:29Z",
-                "open_issues": 36,
+                "open_issues": 37,
                 "owner": "kha-white",
                 "repo": "mokuro",
-                "stars": 1795,
+                "stars": 1796,
                 "topics": [
                   "comics",
                   "comics-reader",
@@ -4411,7 +4364,7 @@
                 "open_issues": 5,
                 "owner": "ndl-lab",
                 "repo": "ndlocr-lite",
-                "stars": 1443,
+                "stars": 1444,
                 "topics": []
               },
               "first_seen": "2026-11-10T00:17:58.172Z"
@@ -4428,11 +4381,11 @@
                 "id": 1027728791,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-24T16:10:52Z",
+                "last_commit": "2026-11-30T19:52:01Z",
                 "open_issues": 14,
                 "owner": "rtr46",
                 "repo": "meikipop",
-                "stars": 743,
+                "stars": 744,
                 "topics": [
                   "dictionary",
                   "japanese",
@@ -4511,7 +4464,7 @@
                 "open_issues": 24,
                 "owner": "AuroraWright",
                 "repo": "owocr",
-                "stars": 321,
+                "stars": 322,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:35:22.918Z"
@@ -4574,7 +4527,7 @@
                 "open_issues": 0,
                 "owner": "rtr46",
                 "repo": "meikiocr",
-                "stars": 105,
+                "stars": 106,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -4811,7 +4764,7 @@
             {
               "node_type": "item",
               "title": "🔗 manga-ocr",
-              "description": "📥 4k 📦 428k ⭐ 2.8k 🟡 july",
+              "description": "📥 4k 📦 433k ⭐ 2.8k 🟡 july",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -4824,7 +4777,7 @@
                 "open_issues": 43,
                 "owner": "kha-white",
                 "repo": "manga-ocr",
-                "stars": 2841,
+                "stars": 2842,
                 "topics": [
                   "comics",
                   "computer-vision",
@@ -4840,7 +4793,7 @@
             {
               "node_type": "item",
               "title": "🔗 mokuro",
-              "description": "📥 459 📦 119k ⭐ 1.8k 🟡 july",
+              "description": "📥 599 📦 119k ⭐ 1.8k 🟡 july",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -4850,10 +4803,10 @@
                 "language": "HTML",
                 "license": "GPL-3.0",
                 "last_commit": "2026-07-20T07:18:29Z",
-                "open_issues": 36,
+                "open_issues": 37,
                 "owner": "kha-white",
                 "repo": "mokuro",
-                "stars": 1795,
+                "stars": 1796,
                 "topics": [
                   "comics",
                   "comics-reader",
@@ -4904,7 +4857,7 @@
             {
               "node_type": "item",
               "title": "🔗 OCR_Japanease",
-              "description": "- - ⭐ 251 🔴 april 2021",
+              "description": "- - ⭐ 253 🔴 april 2021",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -4925,7 +4878,7 @@
             {
               "node_type": "item",
               "title": "🔗 ndlocr_cli",
-              "description": "- - ⭐ 686 🔴 september 2025",
+              "description": "- - ⭐ 691 🔴 september 2025",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -5051,7 +5004,7 @@
             {
               "node_type": "item",
               "title": "🔗 owocr",
-              "description": "📥 521 📦 133k ⭐ 318 🟡 march",
+              "description": "📥 2k 📦 135k ⭐ 321 🟡 march",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -5064,7 +5017,7 @@
                 "open_issues": 24,
                 "owner": "AuroraWright",
                 "repo": "owocr",
-                "stars": 321,
+                "stars": 322,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:35:22.918Z"
@@ -5072,7 +5025,7 @@
             {
               "node_type": "item",
               "title": "🔗 yomitoku",
-              "description": "📥 2k 📦 146k ⭐ 1.7k 🟢 last thursday",
+              "description": "📥 2k 📦 148k ⭐ 1.7k 🟢 november",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -5219,7 +5172,7 @@
             {
               "node_type": "item",
               "title": "🔗 meikiocr",
-              "description": "📥 910 📦 61k ⭐ 103 🟢 september",
+              "description": "📥 2k 📦 64k ⭐ 106 🟢 september",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -5232,7 +5185,7 @@
                 "open_issues": 0,
                 "owner": "rtr46",
                 "repo": "meikiocr",
-                "stars": 105,
+                "stars": 106,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -5255,7 +5208,7 @@
             {
               "node_type": "item",
               "title": "🔗 meikipop",
-              "description": "📥 840 📦 8k ⭐ 736 🟢 last saturday",
+              "description": "📥 293 📦 9k ⭐ 743 🟢 november",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -5264,11 +5217,11 @@
                 "id": 1027728791,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-24T16:10:52Z",
+                "last_commit": "2026-11-30T19:52:01Z",
                 "open_issues": 14,
                 "owner": "rtr46",
                 "repo": "meikipop",
-                "stars": 743,
+                "stars": 744,
                 "topics": [
                   "dictionary",
                   "japanese",
@@ -5287,7 +5240,7 @@
             {
               "node_type": "item",
               "title": "🔗 ndlocr-lite",
-              "description": "📥 119 📦 567 ⭐ 1.4k 🟢 november",
+              "description": "📥 3k 📦 4k ⭐ 1.4k 🟢 last tuesday",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -5300,7 +5253,7 @@
                 "open_issues": 5,
                 "owner": "ndl-lab",
                 "repo": "ndlocr-lite",
-                "stars": 1443,
+                "stars": 1444,
                 "topics": []
               },
               "first_seen": "2026-11-10T00:17:58.172Z"
@@ -5676,6 +5629,27 @@
             },
             {
               "node_type": "item",
+              "title": "shaberi",
+              "description": "Lightblue LLM Eval Framework: tengu, elyza100, ja-mtbench, rakuda",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Lightblue LLM Eval Framework: tengu, elyza100, ja-mtbench, rakuda",
+                "homepage": null,
+                "id": 801871389,
+                "language": "HTML",
+                "license": "Apache-2.0",
+                "last_commit": "2026-04-29T19:01:46Z",
+                "open_issues": 10,
+                "owner": "shisa-ai",
+                "repo": "shaberi",
+                "stars": 21,
+                "topics": []
+              },
+              "first_seen": "2026-12-01T07:00:37.985Z"
+            },
+            {
+              "node_type": "item",
               "title": "gector-ja",
               "description": "BERT-based GEC tagging for Japanese",
               "children": [],
@@ -6037,7 +6011,7 @@
             {
               "node_type": "item",
               "title": "🔗 ginza-transformers",
-              "description": "📥 467 📦 284k ⭐ 16 🟢 september",
+              "description": "📥 737 📦 285k ⭐ 16 🟢 september",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -6165,7 +6139,7 @@
             {
               "node_type": "item",
               "title": "🔗 allennlp-shiba-model",
-              "description": "📥 33 📦 24k ⭐ 12 🔴 june 2021",
+              "description": "📥 71 📦 24k ⭐ 12 🔴 june 2021",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -6302,7 +6276,7 @@
             {
               "node_type": "item",
               "title": "🔗 nagisa_bert",
-              "description": "📥 49 📦 63k ⭐ 5 🟡 february",
+              "description": "📥 89 📦 63k ⭐ 5 🟡 february",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -6350,7 +6324,7 @@
             {
               "node_type": "item",
               "title": "🔗 jptranstokenizer",
-              "description": "📥 85 📦 32k ⭐ 5 🔴 february 2024",
+              "description": "📥 182 📦 32k ⭐ 5 🔴 february 2024",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -6528,7 +6502,7 @@
             {
               "node_type": "item",
               "title": "🔗 llm-jp-eval",
-              "description": "- - ⭐ 175 🟢 last wednesday",
+              "description": "- - ⭐ 175 🟢 last tuesday",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -6713,6 +6687,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-29T00:35:22.918Z"
+            },
+            {
+              "node_type": "item",
+              "title": "🔗 shaberi",
+              "description": "- - ⭐ 21 🟡 april",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Lightblue LLM Eval Framework: tengu, elyza100, ja-mtbench, rakuda",
+                "homepage": null,
+                "id": 801871389,
+                "language": "HTML",
+                "license": "Apache-2.0",
+                "last_commit": "2026-04-29T19:01:46Z",
+                "open_issues": 10,
+                "owner": "shisa-ai",
+                "repo": "shaberi",
+                "stars": 21,
+                "topics": []
+              },
+              "first_seen": "2026-12-01T07:00:37.985Z"
             }
           ],
           "description": "Libraries that utilize pretrained models to improve accuracy and efficiency",
@@ -6739,7 +6734,7 @@
                     "open_issues": 2,
                     "owner": "nanaism",
                     "repo": "yomiyasu",
-                    "stars": 3592,
+                    "stars": 3613,
                     "topics": [
                       "agent-skills",
                       "ai-writing",
@@ -6796,7 +6791,7 @@
                     "open_issues": 1,
                     "owner": "coji",
                     "repo": "natural-japanese",
-                    "stars": 2090,
+                    "stars": 2094,
                     "topics": [
                       "agent-skills",
                       "claude",
@@ -6826,7 +6821,7 @@
                     "open_issues": 96,
                     "owner": "VOICEVOX",
                     "repo": "voicevox_engine",
-                    "stars": 1787,
+                    "stars": 1788,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -6868,7 +6863,7 @@
                     "open_issues": 19,
                     "owner": "Aratako",
                     "repo": "Irodori-TTS",
-                    "stars": 1696,
+                    "stars": 1704,
                     "topics": [
                       "diffusion-models",
                       "flow-matching",
@@ -6893,7 +6888,7 @@
                     "id": 1196059417,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T04:25:28Z",
+                    "last_commit": "2026-11-30T01:51:47Z",
                     "open_issues": 7,
                     "owner": "FujitsuResearch",
                     "repo": "OneCompression",
@@ -6988,7 +6983,7 @@
                     "open_issues": 1,
                     "owner": "nu-dialogue",
                     "repo": "j-moshi",
-                    "stars": 327,
+                    "stars": 328,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -7089,11 +7084,11 @@
                     "id": 952988376,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-21T14:11:18Z",
-                    "open_issues": 3,
+                    "last_commit": "2026-12-01T05:56:17Z",
+                    "open_issues": 2,
                     "owner": "ayutaz",
                     "repo": "piper-plus",
-                    "stars": 245,
+                    "stars": 246,
                     "topics": [
                       "cross-platform",
                       "csharp",
@@ -7306,7 +7301,7 @@
                     "id": 496122031,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-10T11:14:22Z",
+                    "last_commit": "2026-12-01T05:54:34Z",
                     "open_issues": 5,
                     "owner": "ku-nlp",
                     "repo": "kwja",
@@ -7507,7 +7502,7 @@
                     "open_issues": 0,
                     "owner": "kgmkm",
                     "repo": "novel2agent-jp",
-                    "stars": 114,
+                    "stars": 116,
                     "topics": [
                       "ai-agents",
                       "creative-writing",
@@ -7891,7 +7886,7 @@
                     "open_issues": 0,
                     "owner": "zakuro-ai",
                     "repo": "asr",
-                    "stars": 72,
+                    "stars": 73,
                     "topics": [
                       "asr",
                       "audio",
@@ -8595,6 +8590,27 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "mozcdic-ut-jawiki",
+                  "description": "Mozc UT Jawiki Dictionary is a dictionary generated from the Japanese Wikipedia for Mozc.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "A dictionary generated from the Japanese Wikipedia for Mozc.",
+                    "homepage": null,
+                    "id": 589153846,
+                    "language": null,
+                    "license": "NOASSERTION",
+                    "last_commit": "2026-11-03T19:29:20Z",
+                    "open_issues": 0,
+                    "owner": "utuhiro78",
+                    "repo": "mozcdic-ut-jawiki",
+                    "stars": 36,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-29T00:35:22.918Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "Japanera",
                   "description": "Easy Tools for Japanese Era System",
                   "children": [],
@@ -8614,27 +8630,6 @@
                       "japanese-era",
                       "python"
                     ]
-                  },
-                  "first_seen": "2026-08-29T00:35:22.918Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "mozcdic-ut-jawiki",
-                  "description": "Mozc UT Jawiki Dictionary is a dictionary generated from the Japanese Wikipedia for Mozc.",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "A dictionary generated from the Japanese Wikipedia for Mozc.",
-                    "homepage": null,
-                    "id": 589153846,
-                    "language": null,
-                    "license": "NOASSERTION",
-                    "last_commit": "2026-11-03T19:29:20Z",
-                    "open_issues": 0,
-                    "owner": "utuhiro78",
-                    "repo": "mozcdic-ut-jawiki",
-                    "stars": 35,
-                    "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
                 },
@@ -10179,8 +10174,8 @@
                     "id": 1228905644,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-08T03:19:44Z",
-                    "open_issues": 3,
+                    "last_commit": "2026-11-30T08:31:21Z",
+                    "open_issues": 4,
                     "owner": "RyuuNeko1107",
                     "repo": "ja-furigana-dict",
                     "stars": 10,
@@ -11939,7 +11934,7 @@
                     "language": "Python",
                     "license": null,
                     "last_commit": "2026-11-24T17:16:47Z",
-                    "open_issues": 0,
+                    "open_issues": 1,
                     "owner": "DameNianch",
                     "repo": "openif",
                     "stars": 0,
@@ -11950,7 +11945,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 namedivider-python",
-                  "description": "📥 3k 📦 128k ⭐ 253 🟢 october",
+                  "description": "📥 3k 📦 132k ⭐ 253 🟢 october",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -11971,7 +11966,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 asa-python",
-                  "description": "📥 22 📦 32k ⭐ 11 🔴 february 2019",
+                  "description": "📥 69 📦 32k ⭐ 11 🔴 february 2019",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12017,7 +12012,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 toiro",
-                  "description": "📥 63 📦 29k ⭐ 122 🔴 november 2025",
+                  "description": "📥 128 📦 29k ⭐ 120 🔴 november 2025",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12045,7 +12040,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 ja-timex",
-                  "description": "📥 2k 📦 151k ⭐ 140 🔴 november 2023",
+                  "description": "📥 1k 📦 152k ⭐ 141 🔴 november 2023",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12073,7 +12068,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 JapaneseTokenizers",
-                  "description": "📥 137 📦 183k ⭐ 138 🔴 march 2019",
+                  "description": "📥 179 📦 183k ⭐ 138 🔴 march 2019",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12104,7 +12099,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 daaja",
-                  "description": "📥 84 📦 27k ⭐ 64 🔴 february 2023",
+                  "description": "📥 42 📦 27k ⭐ 64 🔴 february 2023",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12129,7 +12124,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 accel-brain-code",
-                  "description": "📥 825 📦 159k ⭐ 328 🔴 december 2023",
+                  "description": "📥 223 📦 159k ⭐ 328 🔴 december 2023",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12170,7 +12165,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 kyoto-reader",
-                  "description": "📥 1k 📦 77k ⭐ 10 🔴 june 2024",
+                  "description": "📥 1k 📦 79k ⭐ 10 🔴 june 2024",
                   "children": [],
                   "repo_info": {
                     "archived": true,
@@ -12197,7 +12192,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 nlplot",
-                  "description": "📥 106 📦 118k ⭐ 237 🔴 september 2022",
+                  "description": "📥 140 📦 118k ⭐ 237 🔴 september 2022",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12246,7 +12241,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 jel",
-                  "description": "📥 27 📦 9k ⭐ 12 🔴 july 2021",
+                  "description": "📥 32 📦 9k ⭐ 12 🔴 july 2021",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12297,7 +12292,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 zunda-python",
-                  "description": "📥 6 📦 6k ⭐ 10 🔴 november 2019",
+                  "description": "📥 11 📦 6k ⭐ 10 🔴 november 2019",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12339,7 +12334,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 showcase",
-                  "description": "📥 9 📦 8k ⭐ 6 🔴 june 2018",
+                  "description": "📥 12 📦 8k ⭐ 6 🔴 june 2018",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12407,7 +12402,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 desuwa",
-                  "description": "📥 30 📦 11k ⭐ 6 🔴 may 2022",
+                  "description": "📥 16 📦 11k ⭐ 6 🔴 may 2022",
                   "children": [],
                   "repo_info": {
                     "archived": true,
@@ -12516,7 +12511,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 pyknp-eventgraph",
-                  "description": "📥 106 📦 69k ⭐ 8 🔴 september 2022",
+                  "description": "📥 109 📦 69k ⭐ 8 🔴 september 2022",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12631,7 +12626,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 negima",
-                  "description": "📥 20 📦 17k ⭐ 14 🔴 august 2018",
+                  "description": "📥 33 📦 17k ⭐ 14 🔴 august 2018",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12673,7 +12668,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 japanese-numbers-python",
-                  "description": "📥 726 📦 2M ⭐ 21 🔴 april 2020",
+                  "description": "📥 561 📦 2M ⭐ 21 🔴 april 2020",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12765,7 +12760,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 chirptext",
-                  "description": "📥 5k 📦 473k ⭐ 7 🔴 october 2022",
+                  "description": "📥 3k 📦 477k ⭐ 7 🔴 october 2022",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12794,7 +12789,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 yubin",
-                  "description": "📥 14 📦 3k ⭐ 3 🔴 october 2019",
+                  "description": "📥 23 📦 3k ⭐ 3 🔴 october 2019",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12819,7 +12814,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 jawiki-cleaner",
-                  "description": "📥 75 📦 27k ⭐ 6 🔴 february 2021",
+                  "description": "📥 81 📦 27k ⭐ 6 🔴 february 2021",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -12844,7 +12839,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 japanese2phoneme",
-                  "description": "📥 13 📦 5k ⭐ 1 🔴 february 2022",
+                  "description": "📥 27 📦 5k ⭐ 1 🔴 february 2022",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13115,7 +13110,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 xvector_jtubespeech",
-                  "description": "📥 50 📦 12k ⭐ 47 🔴 november 2023",
+                  "description": "📥 65 📦 12k ⭐ 47 🔴 november 2023",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13357,7 +13352,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 asr",
-                  "description": "📥 30 📦 5k ⭐ 72 🟢 october",
+                  "description": "📥 88 📦 5k ⭐ 73 🟢 october",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13370,7 +13365,7 @@
                     "open_issues": 0,
                     "owner": "zakuro-ai",
                     "repo": "asr",
-                    "stars": 72,
+                    "stars": 73,
                     "topics": [
                       "asr",
                       "audio",
@@ -13389,7 +13384,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 neural_ime",
-                  "description": "- - ⭐ 67 🔴 december 2016",
+                  "description": "- - ⭐ 66 🔴 december 2016",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13435,7 +13430,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 tinysegmenter",
-                  "description": "📥 408 📦 184k ⭐ 53 🔴 november 2015",
+                  "description": "📥 325 📦 184k ⭐ 53 🔴 november 2015",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13456,7 +13451,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 AugLy-jp",
-                  "description": "📥 63 📦 33k ⭐ 7 🟢 september",
+                  "description": "📥 85 📦 33k ⭐ 7 🟢 september",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13485,7 +13480,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 furigana4epub",
-                  "description": "📥 35 📦 13k ⭐ 34 🔴 september 2021",
+                  "description": "📥 38 📦 14k ⭐ 34 🔴 september 2021",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13512,7 +13507,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 PyKatsuyou",
-                  "description": "📥 42 📦 24k ⭐ 13 🔴 march 2025",
+                  "description": "📥 67 📦 24k ⭐ 13 🔴 march 2025",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13537,7 +13532,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 jageocoder",
-                  "description": "📥 6k 📦 525k ⭐ 109 🟡 march",
+                  "description": "📥 6k 📦 532k ⭐ 109 🟡 march",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13718,7 +13713,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 jinf",
-                  "description": "📥 177 📦 72k ⭐ 4 🟡 august",
+                  "description": "📥 266 📦 73k ⭐ 4 🟡 august",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13739,7 +13734,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 kwja",
-                  "description": "📥 238 📦 69k ⭐ 150 🟢 october",
+                  "description": "📥 436 📦 69k ⭐ 151 🟢 october",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13748,7 +13743,7 @@
                     "id": 496122031,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-10T11:14:22Z",
+                    "last_commit": "2026-12-01T05:54:34Z",
                     "open_issues": 5,
                     "owner": "ku-nlp",
                     "repo": "kwja",
@@ -13831,7 +13826,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 cihai",
-                  "description": "📥 997 📦 235k ⭐ 93 🟢 yesterday",
+                  "description": "📥 773 📦 236k ⭐ 94 🟢 yesterday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13863,7 +13858,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 marine",
-                  "description": "📥 212 📦 19k ⭐ 38 🔴 september 2022",
+                  "description": "📥 245 📦 19k ⭐ 39 🔴 september 2022",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13884,7 +13879,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 whisper-asr-finetune",
-                  "description": "- - ⭐ 32 🔴 december 2022",
+                  "description": "- - ⭐ 33 🔴 december 2022",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13926,7 +13921,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 posuto",
-                  "description": "📥 11k 📦 996k ⭐ 236 🟢 november",
+                  "description": "📥 9k 📦 1M ⭐ 236 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -13973,7 +13968,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 ibus-hiragana",
-                  "description": "- - ⭐ 81 🟡 march",
+                  "description": "- - ⭐ 80 🟡 march",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -14020,7 +14015,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 chikkarpy",
-                  "description": "📥 197 📦 71k ⭐ 55 🔴 february 2022",
+                  "description": "📥 125 📦 71k ⭐ 55 🔴 february 2022",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -14177,7 +14172,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 JaSPICE",
-                  "description": "📥 10 📦 2k ⭐ 9 🟡 june",
+                  "description": "📥 16 📦 2k ⭐ 9 🟡 june",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -14198,7 +14193,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 Retrieval-based-Voice-Conversion-WebUI-JP-localization",
-                  "description": "- - ⭐ 47 🔴 april 2023",
+                  "description": "- - ⭐ 48 🔴 april 2023",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -14219,7 +14214,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 pyopenjtalk",
-                  "description": "📥 34k 📦 2M ⭐ 262 🔴 april 2025",
+                  "description": "📥 42k 📦 2M ⭐ 262 🔴 april 2025",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -14240,7 +14235,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 yomigana-ebook",
-                  "description": "📥 18 📦 9k ⭐ 28 🔴 february 2024",
+                  "description": "📥 31 📦 9k ⭐ 28 🔴 february 2024",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -14410,7 +14405,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 ja-law-parser",
-                  "description": "📥 123 📦 16k ⭐ 25 🔴 january 2024",
+                  "description": "📥 259 📦 16k ⭐ 25 🔴 january 2024",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -14473,7 +14468,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 voicevox_engine",
-                  "description": "- - ⭐ 1.8k 🟢 yesterday",
+                  "description": "- - ⭐ 1.8k 🟢 last thursday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -14486,7 +14481,7 @@
                     "open_issues": 96,
                     "owner": "VOICEVOX",
                     "repo": "voicevox_engine",
-                    "stars": 1787,
+                    "stars": 1788,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -14730,7 +14725,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 pydomino",
-                  "description": "- - ⭐ 44 🔴 august 2025",
+                  "description": "- - ⭐ 45 🔴 august 2025",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -14879,7 +14874,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 mozcdic-ut-jawiki",
-                  "description": "- - ⭐ 34 🟢 november",
+                  "description": "- - ⭐ 36 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -14892,7 +14887,7 @@
                     "open_issues": 0,
                     "owner": "utuhiro78",
                     "repo": "mozcdic-ut-jawiki",
-                    "stars": 35,
+                    "stars": 36,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -15077,7 +15072,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 text2dataset",
-                  "description": "📥 58 📦 18k ⭐ 33 🔴 january 2025",
+                  "description": "📥 142 📦 19k ⭐ 33 🔴 january 2025",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -15273,7 +15268,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 j-moshi",
-                  "description": "- - ⭐ 327 🟢 september",
+                  "description": "- - ⭐ 328 🟢 september",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -15286,7 +15281,7 @@
                     "open_issues": 1,
                     "owner": "nu-dialogue",
                     "repo": "j-moshi",
-                    "stars": 327,
+                    "stars": 328,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -15360,7 +15355,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 llm-jp-judge",
-                  "description": "- - ⭐ 64 🟢 last wednesday",
+                  "description": "- - ⭐ 65 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -15407,7 +15402,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 llm-jp-eval-mm",
-                  "description": "📥 131 📦 20k ⭐ 44 🟢 last saturday",
+                  "description": "📥 91 📦 20k ⭐ 44 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -15428,7 +15423,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 manga109api",
-                  "description": "📥 68 📦 50k ⭐ 132 🔴 march 2022",
+                  "description": "📥 144 📦 50k ⭐ 132 🔴 march 2022",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -15454,7 +15449,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 fastrtc-jp",
-                  "description": "📥 63 📦 7k ⭐ 6 🔴 may 2025",
+                  "description": "📥 45 📦 7k ⭐ 6 🔴 may 2025",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -15669,7 +15664,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 pyopenjtalk-plus",
-                  "description": "📥 21k 📦 911k ⭐ 70 🟢 november",
+                  "description": "📥 26k 📦 941k ⭐ 70 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -15725,7 +15720,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 py-kaomoji",
-                  "description": "📥 34 📦 39k ⭐ 6 🔴 december 2018",
+                  "description": "📥 46 📦 39k ⭐ 6 🔴 december 2018",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -15815,7 +15810,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 piper-plus",
-                  "description": "📥 684 📦 19k ⭐ 242 🟢 november",
+                  "description": "📥 606 📦 19k ⭐ 246 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -15824,11 +15819,11 @@
                     "id": 952988376,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-21T14:11:18Z",
-                    "open_issues": 3,
+                    "last_commit": "2026-12-01T05:56:17Z",
+                    "open_issues": 2,
                     "owner": "ayutaz",
                     "repo": "piper-plus",
-                    "stars": 245,
+                    "stars": 246,
                     "topics": [
                       "cross-platform",
                       "csharp",
@@ -15854,7 +15849,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 Japanera",
-                  "description": "📥 8k 📦 535k ⭐ 36 🔴 june 2025",
+                  "description": "📥 7k 📦 543k ⭐ 36 🔴 june 2025",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -15905,7 +15900,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 kyujipy",
-                  "description": "📥 60 📦 25k ⭐ 22 🟡 january",
+                  "description": "📥 94 📦 25k ⭐ 23 🟡 january",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -15947,7 +15942,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 ja-icd10",
-                  "description": "📥 40 📦 13k ⭐ 5 🔴 july 2021",
+                  "description": "📥 38 📦 13k ⭐ 5 🔴 july 2021",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16031,7 +16026,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 marine-plus",
-                  "description": "📥 115 📦 15k ⭐ 9 🟢 november",
+                  "description": "📥 528 📦 16k ⭐ 9 🟢 last saturday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16163,7 +16158,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 ja-stopword-filter",
-                  "description": "📥 8 📦 7k ⭐ 4 🟡 august",
+                  "description": "📥 2 📦 7k ⭐ 4 🟡 august",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16220,7 +16215,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 himotoki-py",
-                  "description": "📥 173 📦 8k ⭐ 8 🟢 october",
+                  "description": "📥 102 📦 8k ⭐ 8 🟢 october",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16334,7 +16329,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 OneCompression",
-                  "description": "📥 636 📦 12k ⭐ 446 🟢 last thursday",
+                  "description": "📥 235 📦 12k ⭐ 446 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16343,7 +16338,7 @@
                     "id": 1196059417,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T04:25:28Z",
+                    "last_commit": "2026-11-30T01:51:47Z",
                     "open_issues": 7,
                     "owner": "FujitsuResearch",
                     "repo": "OneCompression",
@@ -16432,7 +16427,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 Irodori-TTS",
-                  "description": "- - ⭐ 1.7k 🟢 last wednesday",
+                  "description": "- - ⭐ 1.7k 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16445,7 +16440,7 @@
                     "open_issues": 19,
                     "owner": "Aratako",
                     "repo": "Irodori-TTS",
-                    "stars": 1696,
+                    "stars": 1704,
                     "topics": [
                       "diffusion-models",
                       "flow-matching",
@@ -16530,7 +16525,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 novel2agent-jp",
-                  "description": "- - ⭐ 111 🟢 september",
+                  "description": "- - ⭐ 115 🟢 september",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16543,7 +16538,7 @@
                     "open_issues": 0,
                     "owner": "kgmkm",
                     "repo": "novel2agent-jp",
-                    "stars": 114,
+                    "stars": 116,
                     "topics": [
                       "ai-agents",
                       "creative-writing",
@@ -16577,7 +16572,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 simple-evals-mm",
-                  "description": "- - ⭐ 6 🟢 today",
+                  "description": "- - ⭐ 6 🟢 last wednesday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16602,7 +16597,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 medvoice-jp-asr",
-                  "description": "- - ⭐ 5 🟡 june",
+                  "description": "- - ⭐ 6 🟡 june",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16644,7 +16639,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 llm-jp-moshi",
-                  "description": "- - ⭐ 26 🟢 last friday",
+                  "description": "- - ⭐ 27 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16665,7 +16660,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 shirabe-sdk-python",
-                  "description": "📥 27 📦 1k ⭐ 0 🟡 july",
+                  "description": "📥 35 📦 1k ⭐ 0 🟡 july",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16698,7 +16693,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 fuseji",
-                  "description": "📥 14 📦 837 ⭐ 1 🟡 june",
+                  "description": "📥 21 📦 865 ⭐ 1 🟡 june",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16725,7 +16720,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 moine",
-                  "description": "📥 85 📦 15k ⭐ 10 🟢 september",
+                  "description": "📥 297 📦 16k ⭐ 10 🟢 september",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16775,7 +16770,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 sanoTTS-jp",
-                  "description": "- - ⭐ 72 🟢 november",
+                  "description": "- - ⭐ 74 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16838,7 +16833,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 yomiyasu",
-                  "description": "- - ⭐ 3.4k 🟢 yesterday",
+                  "description": "- - ⭐ 3.6k 🟢 last wednesday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16851,7 +16846,7 @@
                     "open_issues": 2,
                     "owner": "nanaism",
                     "repo": "yomiyasu",
-                    "stars": 3592,
+                    "stars": 3613,
                     "topics": [
                       "agent-skills",
                       "ai-writing",
@@ -16909,7 +16904,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 TextToVoicevox",
-                  "description": "- - ⭐ 1 🟢 last wednesday",
+                  "description": "- - ⭐ 1 🟢 last thursday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -16961,7 +16956,7 @@
                     "open_issues": 1,
                     "owner": "coji",
                     "repo": "natural-japanese",
-                    "stars": 2090,
+                    "stars": 2094,
                     "topics": [
                       "agent-skills",
                       "claude",
@@ -16978,7 +16973,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 Emoji-TTS",
-                  "description": "- - ⭐ 52 🟢 october",
+                  "description": "- - ⭐ 54 🟢 october",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -17008,7 +17003,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 AivisSpeech-Engine",
-                  "description": "- - ⭐ 186 🟢 november",
+                  "description": "- - ⭐ 188 🟢 yesterday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -17044,7 +17039,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 onsei",
-                  "description": "- - ⭐ 41 🟡 august",
+                  "description": "- - ⭐ 42 🟡 august",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -17069,7 +17064,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 furiganalyse",
-                  "description": "- - ⭐ 96 🟡 february",
+                  "description": "- - ⭐ 96 🟢 yesterday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -17105,8 +17100,8 @@
                     "id": 1228905644,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-08T03:19:44Z",
-                    "open_issues": 3,
+                    "last_commit": "2026-11-30T08:31:21Z",
+                    "open_issues": 4,
                     "owner": "RyuuNeko1107",
                     "repo": "ja-furigana-dict",
                     "stars": 10,
@@ -17127,7 +17122,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 Haas-ASR",
-                  "description": "- - ⭐ 48 🟢 october",
+                  "description": "- - ⭐ 51 🟢 october",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -17153,7 +17148,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 openif",
-                  "description": "📥 324 📦 324 ⭐ 0 🟢 november",
+                  "description": "📥 429 📦 429 ⭐ 0 🟢 last tuesday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -17163,7 +17158,7 @@
                     "language": "Python",
                     "license": null,
                     "last_commit": "2026-11-24T17:16:47Z",
-                    "open_issues": 0,
+                    "open_issues": 1,
                     "owner": "DameNianch",
                     "repo": "openif",
                     "stars": 0,
@@ -17342,7 +17337,7 @@
             {
               "node_type": "item",
               "title": "🔗 kytea",
-              "description": "- - ⭐ 218 🔴 april 2020",
+              "description": "- - ⭐ 219 🔴 april 2020",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -17503,11 +17498,11 @@
                     "id": 34376625,
                     "language": "C++",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-28T04:03:49Z",
-                    "open_issues": 31,
+                    "last_commit": "2026-11-30T02:06:11Z",
+                    "open_issues": 32,
                     "owner": "google",
                     "repo": "mozc",
-                    "stars": 3047,
+                    "stars": 3048,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -17697,7 +17692,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 mozc",
-                  "description": "- - ⭐ 3k 🟢 last friday",
+                  "description": "- - ⭐ 3k 🟢 yesterday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -17706,11 +17701,11 @@
                     "id": 34376625,
                     "language": "C++",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-28T04:03:49Z",
-                    "open_issues": 31,
+                    "last_commit": "2026-11-30T02:06:11Z",
+                    "open_issues": 32,
                     "owner": "google",
                     "repo": "mozc",
-                    "stars": 3047,
+                    "stars": 3048,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -17760,7 +17755,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 corvusskk",
-                  "description": "- - ⭐ 382 🟢 november",
+                  "description": "- - ⭐ 382 🟢 yesterday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -17787,7 +17782,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 mozuku",
-                  "description": "- - ⭐ 421 🟡 april",
+                  "description": "- - ⭐ 422 🟡 april",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -17835,8 +17830,8 @@
                 "id": 235590808,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-29T22:06:26Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-30T15:26:02Z",
+                "open_issues": 6,
                 "owner": "lindera",
                 "repo": "lindera",
                 "stars": 711,
@@ -18059,7 +18054,7 @@
             {
               "node_type": "item",
               "title": "🔗 lindera",
-              "description": "- 📦 3.7M ⭐ 709 🟢 today",
+              "description": "- 📦 3.9M ⭐ 711 🟢 today",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -18068,8 +18063,8 @@
                 "id": 235590808,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-29T22:06:26Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-30T15:26:02Z",
+                "open_issues": 6,
                 "owner": "lindera",
                 "repo": "lindera",
                 "stars": 711,
@@ -18086,7 +18081,7 @@
             {
               "node_type": "item",
               "title": "🔗 vaporetto",
-              "description": "- 📦 392k ⭐ 301 🟢 november",
+              "description": "- 📦 409k ⭐ 301 🟢 november",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -18141,7 +18136,7 @@
             {
               "node_type": "item",
               "title": "🔗 vibrato",
-              "description": "- 📦 122k ⭐ 430 🟢 october",
+              "description": "- 📦 129k ⭐ 431 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -18263,7 +18258,7 @@
             {
               "node_type": "item",
               "title": "🔗 mecrab",
-              "description": "- 📦 589 ⭐ 9 🟡 january",
+              "description": "- 📦 621 ⭐ 9 🟡 january",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -18336,8 +18331,8 @@
                 "id": 794387471,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-04-18T03:17:08Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T06:57:11Z",
+                "open_issues": 4,
                 "owner": "yosina-lib",
                 "repo": "yosina",
                 "stars": 27,
@@ -18387,8 +18382,8 @@
                 "id": 1228798365,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-16T00:20:02Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-30T08:48:03Z",
+                "open_issues": 12,
                 "owner": "RyuuNeko1107",
                 "repo": "ja-furigana",
                 "stars": 21,
@@ -18574,7 +18569,7 @@
             {
               "node_type": "item",
               "title": "🔗 wana_kana_rust",
-              "description": "- 📦 745k ⭐ 91 🟡 may",
+              "description": "- 📦 761k ⭐ 93 🟡 may",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -18656,7 +18651,7 @@
             {
               "node_type": "item",
               "title": "🔗 kanaria",
-              "description": "- 📦 3.1M ⭐ 21 🟡 february",
+              "description": "- 📦 3.2M ⭐ 21 🟡 february",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -18702,7 +18697,7 @@
             {
               "node_type": "item",
               "title": "🔗 yosina",
-              "description": "- 📦 1.1k ⭐ 27 🟡 april",
+              "description": "- 📦 1.2k ⭐ 27 🟡 april",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -18711,8 +18706,8 @@
                 "id": 794387471,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-04-18T03:17:08Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T06:57:11Z",
+                "open_issues": 4,
                 "owner": "yosina-lib",
                 "repo": "yosina",
                 "stars": 27,
@@ -18753,7 +18748,7 @@
             {
               "node_type": "item",
               "title": "🔗 haqumei",
-              "description": "- 📦 2.6k ⭐ 12 🟢 november",
+              "description": "- 📦 2.7k ⭐ 12 🟢 november",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -18790,8 +18785,8 @@
                 "id": 1228798365,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-16T00:20:02Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-30T08:48:03Z",
+                "open_issues": 12,
                 "owner": "RyuuNeko1107",
                 "repo": "ja-furigana",
                 "stars": 21,
@@ -18865,8 +18860,8 @@
                 "id": 241506979,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-29T05:07:00Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-30T15:54:36Z",
+                "open_issues": 0,
                 "owner": "lindera",
                 "repo": "lindera-tantivy",
                 "stars": 71,
@@ -18890,8 +18885,8 @@
                 "id": 878524225,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-29T12:16:06Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T06:47:48Z",
+                "open_issues": 0,
                 "owner": "lindera",
                 "repo": "lindera-sqlite",
                 "stars": 24,
@@ -18971,7 +18966,7 @@
             {
               "node_type": "item",
               "title": "🔗 lindera-tantivy",
-              "description": "- 📦 250k ⭐ 71 🟢 yesterday",
+              "description": "- 📦 253k ⭐ 71 🟢 today",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -18980,8 +18975,8 @@
                 "id": 241506979,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-29T05:07:00Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-30T15:54:36Z",
+                "open_issues": 0,
                 "owner": "lindera",
                 "repo": "lindera-tantivy",
                 "stars": 71,
@@ -19065,7 +19060,7 @@
             {
               "node_type": "item",
               "title": "🔗 lindera-sqlite",
-              "description": "- 📦 7.3k ⭐ 24 🟡 august",
+              "description": "- 📦 7.3k ⭐ 24 🟢 today",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -19074,8 +19069,8 @@
                 "id": 878524225,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-29T12:16:06Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T06:47:48Z",
+                "open_issues": 0,
                 "owner": "lindera",
                 "repo": "lindera-sqlite",
                 "stars": 24,
@@ -19104,11 +19099,11 @@
                     "id": 963223041,
                     "language": "Rust",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T21:47:54Z",
-                    "open_issues": 62,
+                    "last_commit": "2026-11-30T22:06:20Z",
+                    "open_issues": 76,
                     "owner": "koharu-rs",
                     "repo": "koharu",
-                    "stars": 6884,
+                    "stars": 6895,
                     "topics": [
                       "computer-vision",
                       "deep-learning",
@@ -19136,11 +19131,11 @@
                     "id": 401730442,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T21:00:45Z",
-                    "open_issues": 169,
+                    "last_commit": "2026-11-30T20:59:01Z",
+                    "open_issues": 170,
                     "owner": "VOICEVOX",
                     "repo": "voicevox_core",
-                    "stars": 1152,
+                    "stars": 1154,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -19264,11 +19259,11 @@
                     "id": 1337383093,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T00:57:48Z",
+                    "last_commit": "2026-11-30T18:01:04Z",
                     "open_issues": 10,
                     "owner": "nwiizo",
                     "repo": "suiko",
-                    "stars": 114,
+                    "stars": 113,
                     "topics": [
                       "cli",
                       "japanese",
@@ -19322,7 +19317,7 @@
                     "id": 141400388,
                     "language": "Rust",
                     "license": null,
-                    "last_commit": "2026-11-29T12:35:06Z",
+                    "last_commit": "2026-12-01T02:47:06Z",
                     "open_issues": 2,
                     "owner": "Asutorufa",
                     "repo": "dictdeck",
@@ -19362,7 +19357,7 @@
                     "open_issues": 7,
                     "owner": "mcgrizzz",
                     "repo": "Yomine",
-                    "stars": 68,
+                    "stars": 69,
                     "topics": [
                       "anki",
                       "flashcards",
@@ -19413,8 +19408,8 @@
                     "id": 579599640,
                     "language": "Rust",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-29T08:26:56Z",
-                    "open_issues": 13,
+                    "last_commit": "2026-12-01T00:30:00Z",
+                    "open_issues": 15,
                     "owner": "jpreprocess",
                     "repo": "jpreprocess",
                     "stars": 61,
@@ -19501,7 +19496,7 @@
                     "open_issues": 15,
                     "owner": "VOICEVOX",
                     "repo": "kanalizer",
-                    "stars": 32,
+                    "stars": 33,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -19545,7 +19540,7 @@
                     "id": 380611534,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T02:13:12Z",
+                    "last_commit": "2026-11-30T04:19:16Z",
                     "open_issues": 0,
                     "owner": "Netdex",
                     "repo": "niinii",
@@ -19766,7 +19761,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 daachorse",
-                  "description": "- 📦 14M ⭐ 288 🟢 october",
+                  "description": "- 📦 15M ⭐ 288 🟢 october",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -19822,7 +19817,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 crawdad",
-                  "description": "- 📦 579k ⭐ 40 🟡 august",
+                  "description": "- 📦 649k ⭐ 40 🟡 august",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -19914,7 +19909,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 voicevox_core",
-                  "description": "- - ⭐ 1.1k 🟢 november",
+                  "description": "- - ⭐ 1.2k 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -19923,11 +19918,11 @@
                     "id": 401730442,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T21:00:45Z",
-                    "open_issues": 169,
+                    "last_commit": "2026-11-30T20:59:01Z",
+                    "open_issues": 170,
                     "owner": "VOICEVOX",
                     "repo": "voicevox_core",
-                    "stars": 1152,
+                    "stars": 1154,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -19991,7 +19986,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 niinii",
-                  "description": "- - ⭐ 16 🟢 october",
+                  "description": "- - ⭐ 18 🟢 today",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -20000,7 +19995,7 @@
                     "id": 380611534,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T02:13:12Z",
+                    "last_commit": "2026-11-30T04:19:16Z",
                     "open_issues": 0,
                     "owner": "Netdex",
                     "repo": "niinii",
@@ -20073,7 +20068,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 jpreprocess",
-                  "description": "- 📦 78k ⭐ 61 🟢 yesterday",
+                  "description": "- 📦 81k ⭐ 61 🟢 today",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -20082,8 +20077,8 @@
                     "id": 579599640,
                     "language": "Rust",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-29T08:26:56Z",
-                    "open_issues": 13,
+                    "last_commit": "2026-12-01T00:30:00Z",
+                    "open_issues": 15,
                     "owner": "jpreprocess",
                     "repo": "jpreprocess",
                     "stars": 61,
@@ -20143,7 +20138,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 kanalizer",
-                  "description": "- - ⭐ 31 🟢 november",
+                  "description": "- - ⭐ 33 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -20156,7 +20151,7 @@
                     "open_issues": 15,
                     "owner": "VOICEVOX",
                     "repo": "kanalizer",
-                    "stars": 32,
+                    "stars": 33,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -20164,7 +20159,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 koharu",
-                  "description": "- 📦 1.8k ⭐ 6.8k 🟢 yesterday",
+                  "description": "- 📦 1.8k ⭐ 6.9k 🟢 last friday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -20173,11 +20168,11 @@
                     "id": 963223041,
                     "language": "Rust",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T21:47:54Z",
-                    "open_issues": 62,
+                    "last_commit": "2026-11-30T22:06:20Z",
+                    "open_issues": 76,
                     "owner": "koharu-rs",
                     "repo": "koharu",
-                    "stars": 6884,
+                    "stars": 6895,
                     "topics": [
                       "computer-vision",
                       "deep-learning",
@@ -20196,7 +20191,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 yomine",
-                  "description": "- - ⭐ 67 🟢 november",
+                  "description": "- - ⭐ 69 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -20209,7 +20204,7 @@
                     "open_issues": 7,
                     "owner": "mcgrizzz",
                     "repo": "Yomine",
-                    "stars": 68,
+                    "stars": 69,
                     "topics": [
                       "anki",
                       "flashcards",
@@ -20252,7 +20247,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 hujiang_dictionary",
-                  "description": "- - ⭐ 73 🟢 november",
+                  "description": "- - ⭐ 73 🟢 today",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -20261,7 +20256,7 @@
                     "id": 141400388,
                     "language": "Rust",
                     "license": null,
-                    "last_commit": "2026-11-29T12:35:06Z",
+                    "last_commit": "2026-12-01T02:47:06Z",
                     "open_issues": 2,
                     "owner": "Asutorufa",
                     "repo": "dictdeck",
@@ -20382,7 +20377,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 suiko",
-                  "description": "- 📦 360 ⭐ 115 🟢 last tuesday",
+                  "description": "- 📦 364 ⭐ 113 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -20391,11 +20386,11 @@
                     "id": 1337383093,
                     "language": "Rust",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T00:57:48Z",
+                    "last_commit": "2026-11-30T18:01:04Z",
                     "open_issues": 10,
                     "owner": "nwiizo",
                     "repo": "suiko",
-                    "stars": 114,
+                    "stars": 113,
                     "topics": [
                       "cli",
                       "japanese",
@@ -20416,7 +20411,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 daac-bpe",
-                  "description": "- 📦 39 ⭐ 3 🟡 august",
+                  "description": "- 📦 41 ⭐ 3 🟡 august",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -20568,7 +20563,7 @@
             {
               "node_type": "item",
               "title": "🔗 kuromoji.js",
-              "description": "📥 602k/week 📦 15M ⭐ 1k 🔴 november 2018",
+              "description": "📥 525k/week 📦 16M ⭐ 1k 🔴 november 2018",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -20589,7 +20584,7 @@
             {
               "node_type": "item",
               "title": "🔗 rakutenma",
-              "description": "📥 33/week 📦 1.4k ⭐ 470 🔴 january 2015",
+              "description": "📥 53/week 📦 1.5k ⭐ 470 🔴 january 2015",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -20610,7 +20605,7 @@
             {
               "node_type": "item",
               "title": "🔗 node-mecab-ya",
-              "description": "📥 132/week 📦 8.3k ⭐ 110 🔴 june 2021",
+              "description": "📥 132/week 📦 8.5k ⭐ 110 🔴 june 2021",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -20631,7 +20626,7 @@
             {
               "node_type": "item",
               "title": "🔗 juman-bin",
-              "description": "📥 13/week 📦 514 ⭐ 3 🔴 may 2017",
+              "description": "📥 10/week 📦 524 ⭐ 3 🔴 may 2017",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -20657,7 +20652,7 @@
             {
               "node_type": "item",
               "title": "🔗 node-mecab-async",
-              "description": "📥 2.9k/week 📦 300k ⭐ 104 🔴 october 2017",
+              "description": "📥 2k/week 📦 297k ⭐ 104 🔴 october 2017",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -20730,11 +20725,11 @@
                 "id": 299460746,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-06T08:14:28Z",
-                "open_issues": 36,
+                "last_commit": "2026-11-30T08:23:28Z",
+                "open_issues": 35,
                 "owner": "geolonia",
                 "repo": "normalize-japanese-addresses",
-                "stars": 966,
+                "stars": 967,
                 "topics": [
                   "address",
                   "address-normalization",
@@ -20780,7 +20775,7 @@
                 "open_issues": 15,
                 "owner": "InterfaceX-co-jp",
                 "repo": "genshijin",
-                "stars": 336,
+                "stars": 337,
                 "topics": [
                   "caveman",
                   "claude",
@@ -21083,7 +21078,7 @@
             {
               "node_type": "item",
               "title": "🔗 kuroshiro",
-              "description": "📥 43k/week 📦 1.1M ⭐ 1k 🟢 october",
+              "description": "📥 45k/week 📦 1.2M ⭐ 1k 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21116,7 +21111,7 @@
             {
               "node_type": "item",
               "title": "🔗 kuroshiro-analyzer-kuromoji",
-              "description": "📥 43k/week 📦 1.1M ⭐ 73 🟢 october",
+              "description": "📥 45k/week 📦 1.2M ⭐ 73 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21148,7 +21143,7 @@
             {
               "node_type": "item",
               "title": "🔗 hepburn",
-              "description": "📥 84k/week 📦 7.1M ⭐ 132 🟢 october",
+              "description": "📥 57k/week 📦 7.1M ⭐ 132 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21177,7 +21172,7 @@
             {
               "node_type": "item",
               "title": "🔗 japanese-numerals-to-number",
-              "description": "📥 199k/week 📦 4.6M ⭐ 59 🔴 february 2023",
+              "description": "📥 191k/week 📦 4.8M ⭐ 59 🔴 february 2023",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21198,7 +21193,7 @@
             {
               "node_type": "item",
               "title": "🔗 jslingua",
-              "description": "📥 221/week 📦 10k ⭐ 53 🔴 october 2023",
+              "description": "📥 163/week 📦 10k ⭐ 53 🔴 october 2023",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21239,7 +21234,7 @@
             {
               "node_type": "item",
               "title": "🔗 WanaKana",
-              "description": "📥 150k/week 📦 4.2M ⭐ 946 🟡 june",
+              "description": "📥 128k/week 📦 4.4M ⭐ 946 🟡 june",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21260,7 +21255,7 @@
             {
               "node_type": "item",
               "title": "🔗 node-romaji-name",
-              "description": "📥 281/week 📦 24k ⭐ 39 🔴 december 2023",
+              "description": "📥 416/week 📦 25k ⭐ 39 🔴 december 2023",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21281,7 +21276,7 @@
             {
               "node_type": "item",
               "title": "🔗 kyujitai.js",
-              "description": "📥 233/week 📦 4.7k ⭐ 24 🔴 august 2020",
+              "description": "📥 105/week 📦 4.9k ⭐ 24 🔴 august 2020",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21306,7 +21301,7 @@
             {
               "node_type": "item",
               "title": "🔗 normalize-japanese-addresses",
-              "description": "📥 43k/week 📦 902k ⭐ 966 🟢 november",
+              "description": "📥 37k/week 📦 947k ⭐ 967 🟢 today",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21315,11 +21310,11 @@
                 "id": 299460746,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-06T08:14:28Z",
-                "open_issues": 36,
+                "last_commit": "2026-11-30T08:23:28Z",
+                "open_issues": 35,
                 "owner": "geolonia",
                 "repo": "normalize-japanese-addresses",
-                "stars": 966,
+                "stars": 967,
                 "topics": [
                   "address",
                   "address-normalization",
@@ -21331,7 +21326,7 @@
             {
               "node_type": "item",
               "title": "🔗 jaconv",
-              "description": "📥 17k/week 📦 727k ⭐ 87 🔴 june 2025",
+              "description": "📥 19k/week 📦 747k ⭐ 87 🔴 june 2025",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21352,7 +21347,7 @@
             {
               "node_type": "item",
               "title": "🔗 romaji-conv",
-              "description": "📥 1.8k/week 📦 114k ⭐ 25 🟡 february",
+              "description": "📥 1.8k/week 📦 116k ⭐ 25 🟡 february",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21379,7 +21374,7 @@
             {
               "node_type": "item",
               "title": "🔗 japanese-addresses-v2",
-              "description": "📥 40k/week 📦 770k ⭐ 87 🟢 september",
+              "description": "📥 35k/week 📦 814k ⭐ 87 🟢 september",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21400,7 +21395,7 @@
             {
               "node_type": "item",
               "title": "🔗 jptext-to-emoji",
-              "description": "📥 29/week 📦 671 ⭐ 1 🟡 june",
+              "description": "📥 11/week 📦 684 ⭐ 1 🟡 june",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21421,7 +21416,7 @@
             {
               "node_type": "item",
               "title": "🔗 japanese.js",
-              "description": "📥 2.2k/week 📦 93k ⭐ 167 🔴 august 2020",
+              "description": "📥 1.9k/week 📦 95k ⭐ 167 🔴 august 2020",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21450,7 +21445,7 @@
             {
               "node_type": "item",
               "title": "🔗 genshijin",
-              "description": "- - ⭐ 336 🟡 august",
+              "description": "- - ⭐ 337 🟡 august",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -21463,7 +21458,7 @@
                 "open_issues": 15,
                 "owner": "InterfaceX-co-jp",
                 "repo": "genshijin",
-                "stars": 336,
+                "stars": 337,
                 "topics": [
                   "caveman",
                   "claude",
@@ -21500,7 +21495,7 @@
                     "open_issues": 358,
                     "owner": "VOICEVOX",
                     "repo": "voicevox",
-                    "stars": 3315,
+                    "stars": 3317,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -21558,7 +21553,7 @@
                     "open_issues": 1,
                     "owner": "cokice",
                     "repo": "japanese-analyzer",
-                    "stars": 805,
+                    "stars": 806,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -21579,7 +21574,7 @@
                     "open_issues": 7,
                     "owner": "bangumi-data",
                     "repo": "bangumi-data",
-                    "stars": 665,
+                    "stars": 666,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -22182,7 +22177,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 bangumi-data",
-                  "description": "📥 1.7k/week 📦 67k ⭐ 665 🟢 last tuesday",
+                  "description": "📥 1.4k/week 📦 68k ⭐ 665 🟢 yesterday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22195,7 +22190,7 @@
                     "open_issues": 7,
                     "owner": "bangumi-data",
                     "repo": "bangumi-data",
-                    "stars": 665,
+                    "stars": 666,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -22290,7 +22285,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 japanese-toolkit",
-                  "description": "📥 14/week 📦 497 ⭐ 64 🔴 january 2023",
+                  "description": "📥 4/week 📦 501 ⭐ 64 🔴 january 2023",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22311,7 +22306,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 analyze-desumasu-dearu",
-                  "description": "📥 426k/week 📦 10M ⭐ 18 🟢 yesterday",
+                  "description": "📥 410k/week 📦 10M ⭐ 18 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22337,7 +22332,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 hatsuon",
-                  "description": "📥 65/week 📦 3.4k ⭐ 38 🔴 march 2022",
+                  "description": "📥 81/week 📦 3.5k ⭐ 38 🔴 march 2022",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22392,7 +22387,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 mecab-ipadic-seed",
-                  "description": "📥 639/week 📦 14k ⭐ 8 🔴 july 2016",
+                  "description": "📥 620/week 📦 15k ⭐ 8 🔴 july 2016",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22455,7 +22450,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 pitch-accent",
-                  "description": "📥 7/week 📦 218 ⭐ 2 🔴 september 2023",
+                  "description": "📥 8/week 📦 226 ⭐ 2 🔴 september 2023",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22476,7 +22471,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 kana2ipa",
-                  "description": "📥 26/week 📦 1.9k ⭐ 19 🔴 october 2020",
+                  "description": "📥 51/week 📦 1.9k ⭐ 19 🔴 october 2020",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22510,7 +22505,7 @@
                     "open_issues": 358,
                     "owner": "VOICEVOX",
                     "repo": "voicevox",
-                    "stars": 3315,
+                    "stars": 3317,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -22518,7 +22513,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 kamiya-codec",
-                  "description": "📥 321/week 📦 6.9k ⭐ 30 🔴 may 2025",
+                  "description": "📥 128/week 📦 6.9k ⭐ 30 🔴 may 2025",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22539,7 +22534,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 closewords",
-                  "description": "📥 216/week 📦 357k ⭐ 5 🟡 may",
+                  "description": "📥 141/week 📦 343k ⭐ 5 🟡 may",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22571,7 +22566,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 japanese-analyzer",
-                  "description": "- - ⭐ 801 🟢 november",
+                  "description": "- - ⭐ 806 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22584,7 +22579,7 @@
                     "open_issues": 1,
                     "owner": "cokice",
                     "repo": "japanese-analyzer",
-                    "stars": 805,
+                    "stars": 806,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -22592,7 +22587,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 japanese-furigana-normalize",
-                  "description": "📥 34/week 📦 2.4k ⭐ 8 🔴 july 2024",
+                  "description": "📥 25/week 📦 2.4k ⭐ 8 🔴 july 2024",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22652,7 +22647,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 kaitai",
-                  "description": "- - ⭐ 1 🟢 last thursday",
+                  "description": "- - ⭐ 1 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22673,7 +22668,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 tsukeru-furigana-converter",
-                  "description": "- - ⭐ 11 🟢 yesterday",
+                  "description": "- - ⭐ 11 🟢 last friday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22706,7 +22701,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 sudachi-synonyms-dictionary",
-                  "description": "📥 11k/week 📦 349k ⭐ 15 🟢 november",
+                  "description": "📥 14k/week 📦 364k ⭐ 15 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22731,7 +22726,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 qmd-ja",
-                  "description": "📥 20/week 📦 1.7k ⭐ 2 🟢 september",
+                  "description": "📥 23/week 📦 1.8k ⭐ 2 🟢 september",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22760,7 +22755,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 shirabe-sdk",
-                  "description": "📥 17/week 📦 609 ⭐ 0 🟡 july",
+                  "description": "📥 10/week 📦 624 ⭐ 0 🟡 july",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22814,7 +22809,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 sys1grep",
-                  "description": "📥 19/week 📦 825 ⭐ 157 🟢 november",
+                  "description": "📥 14/week 📦 845 ⭐ 157 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22835,7 +22830,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 miteiru",
-                  "description": "- - ⭐ 122 🟢 last saturday",
+                  "description": "- - ⭐ 123 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -22908,7 +22903,7 @@
                 "open_issues": 1,
                 "owner": "ikawaha",
                 "repo": "kagome",
-                "stars": 988,
+                "stars": 989,
                 "topics": [
                   "hacktoberfest",
                   "japanese",
@@ -22926,7 +22921,7 @@
             {
               "node_type": "item",
               "title": "🔗 kagome",
-              "description": "- - ⭐ 988 🟢 november",
+              "description": "- - ⭐ 989 🟢 last friday",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -22939,7 +22934,7 @@
                 "open_issues": 1,
                 "owner": "ikawaha",
                 "repo": "kagome",
-                "stars": 988,
+                "stars": 989,
                 "topics": [
                   "hacktoberfest",
                   "japanese",
@@ -22999,7 +22994,7 @@
                     "id": 502970043,
                     "language": "Go",
                     "license": null,
-                    "last_commit": "2026-11-25T00:42:49Z",
+                    "last_commit": "2026-11-30T00:41:49Z",
                     "open_issues": 13,
                     "owner": "jiro4989",
                     "repo": "ojosama",
@@ -23179,8 +23174,8 @@
                     "id": 1266302957,
                     "language": "Go",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T02:13:58Z",
-                    "open_issues": 0,
+                    "last_commit": "2026-12-01T02:21:44Z",
+                    "open_issues": 1,
                     "owner": "baneido",
                     "repo": "jp-pii-detector",
                     "stars": 5,
@@ -23191,7 +23186,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 ojosama",
-                  "description": "- - ⭐ 388 🟢 last thursday",
+                  "description": "- - ⭐ 388 🟢 today",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -23200,7 +23195,7 @@
                     "id": 502970043,
                     "language": "Go",
                     "license": null,
-                    "last_commit": "2026-11-25T00:42:49Z",
+                    "last_commit": "2026-11-30T00:41:49Z",
                     "open_issues": 13,
                     "owner": "jiro4989",
                     "repo": "ojosama",
@@ -23295,7 +23290,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 go-kakasi",
-                  "description": "- - ⭐ 6 🟢 last friday",
+                  "description": "- - ⭐ 6 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -23395,7 +23390,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 jp-pii-detector",
-                  "description": "- - ⭐ 5 🟢 yesterday",
+                  "description": "- - ⭐ 5 🟢 today",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -23404,8 +23399,8 @@
                     "id": 1266302957,
                     "language": "Go",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T02:13:58Z",
-                    "open_issues": 0,
+                    "last_commit": "2026-12-01T02:21:44Z",
+                    "open_issues": 1,
                     "owner": "baneido",
                     "repo": "jp-pii-detector",
                     "stars": 5,
@@ -23585,7 +23580,7 @@
             {
               "node_type": "item",
               "title": "🔗 SudachiDict",
-              "description": "- - ⭐ 318 🟢 october",
+              "description": "- - ⭐ 320 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -23699,7 +23694,7 @@
                     "open_issues": 7,
                     "owner": "fauu",
                     "repo": "Kamite",
-                    "stars": 145,
+                    "stars": 146,
                     "topics": [
                       "anime",
                       "deepl",
@@ -23958,7 +23953,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 Kamite",
-                  "description": "- - ⭐ 145 🔴 march 2025",
+                  "description": "- - ⭐ 146 🔴 march 2025",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -23971,7 +23966,7 @@
                     "open_issues": 7,
                     "owner": "fauu",
                     "repo": "Kamite",
-                    "stars": 145,
+                    "stars": 146,
                     "topics": [
                       "anime",
                       "deepl",
@@ -24420,7 +24415,7 @@
             {
               "node_type": "item",
               "title": "🔗 aovec",
-              "description": "📥 121 📦 88k ⭐ 3 🔴 january 2023",
+              "description": "📥 110 📦 88k ⭐ 3 🔴 january 2023",
               "children": [],
               "repo_info": {
                 "archived": true,
@@ -25309,7 +25304,7 @@
             {
               "node_type": "item",
               "title": "🔗 SudachiTra",
-              "description": "📥 379 📦 214k ⭐ 81 🔴 december 2023",
+              "description": "📥 655 📦 215k ⭐ 81 🔴 december 2023",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -25351,7 +25346,7 @@
             {
               "node_type": "item",
               "title": "🔗 shiba",
-              "description": "📥 19 📦 9k ⭐ 89 🔴 november 2023",
+              "description": "📥 40 📦 10k ⭐ 89 🔴 november 2023",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -26034,7 +26029,7 @@
             "open_issues": 32,
             "owner": "uezo",
             "repo": "ChatdollKit",
-            "stars": 1286,
+            "stars": 1288,
             "topics": [
               "3d-model",
               "ai-companion",
@@ -26087,7 +26082,7 @@
             "open_issues": 8,
             "owner": "uezo",
             "repo": "aiavatarkit",
-            "stars": 708,
+            "stars": 709,
             "topics": [
               "chatgpt",
               "metaverse",
@@ -26115,7 +26110,7 @@
             "open_issues": 0,
             "owner": "dahatake",
             "repo": "GenerativeAI-Prompt-Sample-Japanese",
-            "stars": 441,
+            "stars": 442,
             "topics": [
               "chatgpt",
               "prompt"
@@ -26577,7 +26572,7 @@
         {
           "node_type": "item",
           "title": "🔗 wanna",
-          "description": "📥 60 📦 22k ⭐ 142 🔴 april 2023",
+          "description": "📥 45 📦 22k ⭐ 142 🔴 april 2023",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -26611,7 +26606,7 @@
             "open_issues": 32,
             "owner": "uezo",
             "repo": "ChatdollKit",
-            "stars": 1286,
+            "stars": 1288,
             "topics": [
               "3d-model",
               "ai-companion",
@@ -26800,7 +26795,7 @@
         {
           "node_type": "item",
           "title": "🔗 chatvrm",
-          "description": "- - ⭐ 848 🔴 may 2025",
+          "description": "- - ⭐ 847 🔴 may 2025",
           "children": [],
           "repo_info": {
             "archived": true,
@@ -26863,7 +26858,7 @@
         {
           "node_type": "item",
           "title": "🔗 aiavatarkit",
-          "description": "- - ⭐ 705 🟢 last saturday",
+          "description": "- - ⭐ 708 🟢 yesterday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -26876,7 +26871,7 @@
             "open_issues": 8,
             "owner": "uezo",
             "repo": "aiavatarkit",
-            "stars": 708,
+            "stars": 709,
             "topics": [
               "chatgpt",
               "metaverse",
@@ -27019,7 +27014,7 @@
         {
           "node_type": "item",
           "title": "🔗 generativeai-prompt-sample-japanese",
-          "description": "- - ⭐ 441 🟢 november",
+          "description": "- - ⭐ 442 🟢 last thursday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -27032,7 +27027,7 @@
             "open_issues": 0,
             "owner": "dahatake",
             "repo": "GenerativeAI-Prompt-Sample-Japanese",
-            "stars": 441,
+            "stars": 442,
             "topics": [
               "chatgpt",
               "prompt"
@@ -27088,11 +27083,11 @@
             "id": 1395172468,
             "language": "C#",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T19:40:34Z",
-            "open_issues": 325,
+            "last_commit": "2026-12-01T07:00:01Z",
+            "open_issues": 313,
             "owner": "yksr-melt",
             "repo": "Meltype",
-            "stars": 1718,
+            "stars": 1760,
             "topics": [
               "ime",
               "japanese",
@@ -27115,11 +27110,11 @@
             "id": 774698687,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-11-22T15:07:59Z",
-            "open_issues": 35,
+            "last_commit": "2026-12-01T00:23:41Z",
+            "open_issues": 36,
             "owner": "azooKey",
             "repo": "azooKey-Desktop",
-            "stars": 1120,
+            "stars": 1122,
             "topics": [
               "azookey",
               "ime",
@@ -27147,7 +27142,7 @@
             "open_issues": 16,
             "owner": "MarvNC",
             "repo": "yomitan-dictionaries",
-            "stars": 963,
+            "stars": 964,
             "topics": [
               "cantonese",
               "cantonese-dictionary",
@@ -27183,11 +27178,11 @@
             "id": 581086426,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-11-24T10:01:03Z",
+            "last_commit": "2026-11-30T10:05:04Z",
             "open_issues": 32,
             "owner": "azooKey",
             "repo": "azooKey",
-            "stars": 822,
+            "stars": 824,
             "topics": [
               "azookey",
               "ime",
@@ -27304,7 +27299,7 @@
             "id": 51254948,
             "language": "Kotlin",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-23T23:15:43Z",
+            "last_commit": "2026-12-01T00:47:43Z",
             "open_issues": 1,
             "owner": "scriptin",
             "repo": "jmdict-simplified",
@@ -27371,11 +27366,11 @@
             "id": 696033236,
             "language": "Kotlin",
             "license": "MIT",
-            "last_commit": "2026-11-29T13:38:39Z",
-            "open_issues": 38,
+            "last_commit": "2026-11-30T23:17:29Z",
+            "open_issues": 34,
             "owner": "KazumaProject",
             "repo": "JapaneseKeyboard",
-            "stars": 377,
+            "stars": 378,
             "topics": [
               "japanese-kana",
               "keyboard"
@@ -27395,7 +27390,7 @@
             "id": 696075636,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T14:00:31Z",
+            "last_commit": "2026-11-30T16:35:05Z",
             "open_issues": 0,
             "owner": "yomidevs",
             "repo": "jmdict-yomitan",
@@ -27451,11 +27446,11 @@
             "id": 49001729,
             "language": "Python",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-24T15:43:24Z",
+            "last_commit": "2026-11-29T23:36:33Z",
             "open_issues": 2,
             "owner": "kujirahand",
             "repo": "EJDict",
-            "stars": 279,
+            "stars": 280,
             "topics": [
               "dictionary",
               "english",
@@ -27481,7 +27476,7 @@
             "open_issues": 25,
             "owner": "7ka-Hiira",
             "repo": "hazkey",
-            "stars": 257,
+            "stars": 258,
             "topics": [
               "fcitx5",
               "ime",
@@ -27508,10 +27503,10 @@
             "language": "Swift",
             "license": "MIT",
             "last_commit": "2026-11-29T14:32:40Z",
-            "open_issues": 15,
+            "open_issues": 16,
             "owner": "azooKey",
             "repo": "AzooKeyKanaKanjiConverter",
-            "stars": 182,
+            "stars": 183,
             "topics": [
               "azookey",
               "ime",
@@ -27774,7 +27769,7 @@
             "open_issues": 7,
             "owner": "peaceiris",
             "repo": "google-ime-dictionary",
-            "stars": 111,
+            "stars": 112,
             "topics": [
               "abbreviations",
               "atok",
@@ -27904,7 +27899,7 @@
             "id": 755454455,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-29T00:12:03Z",
+            "last_commit": "2026-12-01T00:14:10Z",
             "open_issues": 0,
             "owner": "MarvNC",
             "repo": "pixiv-yomitan",
@@ -28039,7 +28034,7 @@
             "id": 289701036,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-21T20:21:35Z",
+            "last_commit": "2026-11-30T06:02:36Z",
             "open_issues": 2,
             "owner": "tokuhirom",
             "repo": "jawiki-kana-kanji-dict",
@@ -28290,27 +28285,6 @@
         },
         {
           "node_type": "item",
-          "title": "skk-jisyo.emoji-ja",
-          "description": "日本語の読みから Emoji に変換するための SKK 辞書 😂",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "日本語の読みから Emoji に変換するための SKK 辞書 😂",
-            "homepage": null,
-            "id": 124915696,
-            "language": "Ruby",
-            "license": "BSD-3-Clause",
-            "last_commit": "2023-07-01T14:20:37Z",
-            "open_issues": 2,
-            "owner": "ymrl",
-            "repo": "SKK-JISYO.emoji-ja",
-            "stars": 30,
-            "topics": []
-          },
-          "first_seen": "2026-08-29T00:35:22.918Z"
-        },
-        {
-          "node_type": "item",
           "title": "mozcdic-ut-personal-names",
           "description": "A personal name dictionary for Mozc.",
           "children": [],
@@ -28325,6 +28299,27 @@
             "open_issues": 0,
             "owner": "utuhiro78",
             "repo": "mozcdic-ut-personal-names",
+            "stars": 31,
+            "topics": []
+          },
+          "first_seen": "2026-08-29T00:35:22.918Z"
+        },
+        {
+          "node_type": "item",
+          "title": "skk-jisyo.emoji-ja",
+          "description": "日本語の読みから Emoji に変換するための SKK 辞書 😂",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "日本語の読みから Emoji に変換するための SKK 辞書 😂",
+            "homepage": null,
+            "id": 124915696,
+            "language": "Ruby",
+            "license": "BSD-3-Clause",
+            "last_commit": "2023-07-01T14:20:37Z",
+            "open_issues": 2,
+            "owner": "ymrl",
+            "repo": "SKK-JISYO.emoji-ja",
             "stars": 30,
             "topics": []
           },
@@ -28371,7 +28366,7 @@
             "open_issues": 0,
             "owner": "utuhiro78",
             "repo": "mozcdic-ut-place-names",
-            "stars": 27,
+            "stars": 28,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
@@ -28392,7 +28387,7 @@
             "open_issues": 0,
             "owner": "kiyoka",
             "repo": "sekka",
-            "stars": 27,
+            "stars": 28,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
@@ -28413,7 +28408,7 @@
             "open_issues": 0,
             "owner": "utuhiro78",
             "repo": "mozcdic-ut-sudachidict",
-            "stars": 26,
+            "stars": 27,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
@@ -28544,7 +28539,7 @@
             "id": 55282742,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T08:49:01Z",
+            "last_commit": "2026-12-01T01:00:07Z",
             "open_issues": 1,
             "owner": "katahiromz",
             "repo": "mzimeja",
@@ -28630,7 +28625,7 @@
             "id": 976524925,
             "language": "Perl",
             "license": "NOASSERTION",
-            "last_commit": "2026-09-27T13:16:18Z",
+            "last_commit": "2026-11-30T09:32:47Z",
             "open_issues": 11,
             "owner": "canna-input",
             "repo": "canna",
@@ -28655,7 +28650,7 @@
             "open_issues": 1,
             "owner": "mtripg6666tdr",
             "repo": "Kaomoji_proj",
-            "stars": 12,
+            "stars": 13,
             "topics": [
               "dictionary",
               "ime",
@@ -28834,7 +28829,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-26T22:51:07Z",
-            "open_issues": 15,
+            "open_issues": 19,
             "owner": "KazumaProject",
             "repo": "kotlin-kana-kanji-converter",
             "stars": 7,
@@ -29220,7 +29215,7 @@
         {
           "node_type": "item",
           "title": "🔗 jamdict",
-          "description": "📥 2k 📦 103k ⭐ 172 🔴 june 2021",
+          "description": "📥 2k 📦 106k ⭐ 172 🔴 june 2021",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29253,7 +29248,7 @@
         {
           "node_type": "item",
           "title": "🔗 unidic-py",
-          "description": "📥 88k 📦 13M ⭐ 114 🔴 february 2025",
+          "description": "📥 82k 📦 13M ⭐ 114 🔴 february 2025",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29320,7 +29315,7 @@
         {
           "node_type": "item",
           "title": "🔗 jawiki-kana-kanji-dict",
-          "description": "- - ⭐ 66 🟢 last friday",
+          "description": "- - ⭐ 66 🟢 today",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29329,7 +29324,7 @@
             "id": 289701036,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-21T20:21:35Z",
+            "last_commit": "2026-11-30T06:02:36Z",
             "open_issues": 2,
             "owner": "tokuhirom",
             "repo": "jawiki-kana-kanji-dict",
@@ -29393,7 +29388,7 @@
         {
           "node_type": "item",
           "title": "🔗 ipadic-py",
-          "description": "📥 50k 📦 8M ⭐ 25 🔴 october 2021",
+          "description": "📥 81k 📦 8M ⭐ 25 🔴 october 2021",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29414,7 +29409,7 @@
         {
           "node_type": "item",
           "title": "🔗 unidic-lite",
-          "description": "📥 242k 📦 15M ⭐ 52 🔴 september 2020",
+          "description": "📥 229k 📦 15M ⭐ 52 🔴 september 2020",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29471,7 +29466,7 @@
         {
           "node_type": "item",
           "title": "🔗 google-ime-dictionary",
-          "description": "- - ⭐ 111 🟡 may",
+          "description": "- - ⭐ 112 🟡 may",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29484,7 +29479,7 @@
             "open_issues": 7,
             "owner": "peaceiris",
             "repo": "google-ime-dictionary",
-            "stars": 111,
+            "stars": 112,
             "topics": [
               "abbreviations",
               "atok",
@@ -29617,7 +29612,7 @@
         {
           "node_type": "item",
           "title": "🔗 nijisanji-ime-dic",
-          "description": "- - ⭐ 44 🟡 august",
+          "description": "- - ⭐ 44 🟢 last friday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29659,7 +29654,7 @@
         {
           "node_type": "item",
           "title": "🔗 EJDict",
-          "description": "- - ⭐ 279 🟢 october",
+          "description": "- - ⭐ 279 🟢 yesterday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29668,11 +29663,11 @@
             "id": 49001729,
             "language": "Python",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-24T15:43:24Z",
+            "last_commit": "2026-11-29T23:36:33Z",
             "open_issues": 2,
             "owner": "kujirahand",
             "repo": "EJDict",
-            "stars": 279,
+            "stars": 280,
             "topics": [
               "dictionary",
               "english",
@@ -29733,7 +29728,7 @@
         {
           "node_type": "item",
           "title": "🔗 jmdict-simplified",
-          "description": "- - ⭐ 405 🟢 november",
+          "description": "- - ⭐ 406 🟢 november",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29742,7 +29737,7 @@
             "id": 51254948,
             "language": "Kotlin",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-23T23:15:43Z",
+            "last_commit": "2026-12-01T00:47:43Z",
             "open_issues": 1,
             "owner": "scriptin",
             "repo": "jmdict-simplified",
@@ -29864,7 +29859,7 @@
         {
           "node_type": "item",
           "title": "🔗 jmdict-yomitan",
-          "description": "- - ⭐ 333 🟢 last wednesday",
+          "description": "- - ⭐ 335 🟢 last saturday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29873,7 +29868,7 @@
             "id": 696075636,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T14:00:31Z",
+            "last_commit": "2026-11-30T16:35:05Z",
             "open_issues": 0,
             "owner": "yomidevs",
             "repo": "jmdict-yomitan",
@@ -29894,7 +29889,7 @@
         {
           "node_type": "item",
           "title": "🔗 yomitan-jlpt-vocab",
-          "description": "- - ⭐ 144 🔴 august 2025",
+          "description": "- - ⭐ 145 🔴 august 2025",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29915,7 +29910,7 @@
         {
           "node_type": "item",
           "title": "🔗 jiten",
-          "description": "- - ⭐ 133 🔴 december 2023",
+          "description": "- - ⭐ 134 🔴 december 2023",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29957,7 +29952,7 @@
         {
           "node_type": "item",
           "title": "🔗 pixiv-yomitan",
-          "description": "- - ⭐ 74 🟢 last wednesday",
+          "description": "- - ⭐ 76 🟢 november",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -29966,7 +29961,7 @@
             "id": 755454455,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-29T00:12:03Z",
+            "last_commit": "2026-12-01T00:14:10Z",
             "open_issues": 0,
             "owner": "MarvNC",
             "repo": "pixiv-yomitan",
@@ -30008,7 +30003,7 @@
         {
           "node_type": "item",
           "title": "🔗 yomitan-dictionaries",
-          "description": "- - ⭐ 959 🟡 march",
+          "description": "- - ⭐ 964 🟡 march",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30021,7 +30016,7 @@
             "open_issues": 16,
             "owner": "MarvNC",
             "repo": "yomitan-dictionaries",
-            "stars": 963,
+            "stars": 964,
             "topics": [
               "cantonese",
               "cantonese-dictionary",
@@ -30230,7 +30225,7 @@
         {
           "node_type": "item",
           "title": "🔗 azooKey",
-          "description": "- - ⭐ 815 🟢 last saturday",
+          "description": "- - ⭐ 824 🟢 today",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30239,11 +30234,11 @@
             "id": 581086426,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-11-24T10:01:03Z",
+            "last_commit": "2026-11-30T10:05:04Z",
             "open_issues": 32,
             "owner": "azooKey",
             "repo": "azooKey",
-            "stars": 822,
+            "stars": 824,
             "topics": [
               "azookey",
               "ime",
@@ -30262,7 +30257,7 @@
         {
           "node_type": "item",
           "title": "🔗 azooKey-Desktop",
-          "description": "- - ⭐ 1.1k 🟢 yesterday",
+          "description": "- - ⭐ 1.1k 🟢 november",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30271,11 +30266,11 @@
             "id": 774698687,
             "language": "Swift",
             "license": "MIT",
-            "last_commit": "2026-11-22T15:07:59Z",
-            "open_issues": 35,
+            "last_commit": "2026-12-01T00:23:41Z",
+            "open_issues": 36,
             "owner": "azooKey",
             "repo": "azooKey-Desktop",
-            "stars": 1120,
+            "stars": 1122,
             "topics": [
               "azookey",
               "ime",
@@ -30290,7 +30285,7 @@
         {
           "node_type": "item",
           "title": "🔗 hazkey",
-          "description": "- - ⭐ 255 🟡 february",
+          "description": "- - ⭐ 258 🟡 february",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30303,7 +30298,7 @@
             "open_issues": 25,
             "owner": "7ka-Hiira",
             "repo": "hazkey",
-            "stars": 257,
+            "stars": 258,
             "topics": [
               "fcitx5",
               "ime",
@@ -30320,7 +30315,7 @@
         {
           "node_type": "item",
           "title": "🔗 mozcdic-ut-place-names",
-          "description": "- - ⭐ 26 🟢 november",
+          "description": "- - ⭐ 28 🟢 november",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30333,7 +30328,7 @@
             "open_issues": 0,
             "owner": "utuhiro78",
             "repo": "mozcdic-ut-place-names",
-            "stars": 27,
+            "stars": 28,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
@@ -30341,7 +30336,7 @@
         {
           "node_type": "item",
           "title": "🔗 AzooKeyKanaKanjiConverter",
-          "description": "- - ⭐ 182 🟢 yesterday",
+          "description": "- - ⭐ 183 🟢 yesterday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30351,10 +30346,10 @@
             "language": "Swift",
             "license": "MIT",
             "last_commit": "2026-11-29T14:32:40Z",
-            "open_issues": 15,
+            "open_issues": 16,
             "owner": "azooKey",
             "repo": "AzooKeyKanaKanjiConverter",
-            "stars": 182,
+            "stars": 183,
             "topics": [
               "azookey",
               "ime",
@@ -30415,7 +30410,7 @@
         {
           "node_type": "item",
           "title": "🔗 cjkvi-dict",
-          "description": "- - ⭐ 115 🔴 september 2017",
+          "description": "- - ⭐ 115 🟢 last thursday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30461,7 +30456,7 @@
         {
           "node_type": "item",
           "title": "🔗 kanji-dict",
-          "description": "- - ⭐ 6 🟢 september",
+          "description": "- - ⭐ 6 🟢 last wednesday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30495,7 +30490,7 @@
             "open_issues": 1,
             "owner": "mtripg6666tdr",
             "repo": "Kaomoji_proj",
-            "stars": 12,
+            "stars": 13,
             "topics": [
               "dictionary",
               "ime",
@@ -30508,7 +30503,7 @@
         {
           "node_type": "item",
           "title": "🔗 kotlin-kana-kanji-converter",
-          "description": "- - ⭐ 7 🟢 november",
+          "description": "- - ⭐ 7 🟢 last thursday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30518,7 +30513,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-26T22:51:07Z",
-            "open_issues": 15,
+            "open_issues": 19,
             "owner": "KazumaProject",
             "repo": "kotlin-kana-kanji-converter",
             "stars": 7,
@@ -30555,7 +30550,7 @@
         {
           "node_type": "item",
           "title": "🔗 ichiran",
-          "description": "- - ⭐ 413 🟢 october",
+          "description": "- - ⭐ 412 🟢 october",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30605,7 +30600,7 @@
         {
           "node_type": "item",
           "title": "🔗 colloquial-kansai-dictionary",
-          "description": "- - ⭐ 10 🟢 last thursday",
+          "description": "- - ⭐ 10 🟢 november",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30677,7 +30672,7 @@
         {
           "node_type": "item",
           "title": "🔗 macskk",
-          "description": "- - ⭐ 322 🟢 yesterday",
+          "description": "- - ⭐ 322 🟢 last saturday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30703,7 +30698,7 @@
         {
           "node_type": "item",
           "title": "🔗 nandoku",
-          "description": "- - ⭐ 1 🟡 may",
+          "description": "- - ⭐ 1 🟢 last thursday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30766,7 +30761,7 @@
         {
           "node_type": "item",
           "title": "🔗 sekka",
-          "description": "- - ⭐ 25 🟡 may",
+          "description": "- - ⭐ 28 🟡 may",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30779,7 +30774,7 @@
             "open_issues": 0,
             "owner": "kiyoka",
             "repo": "sekka",
-            "stars": 27,
+            "stars": 28,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
@@ -30871,7 +30866,7 @@
         {
           "node_type": "item",
           "title": "🔗 mozcdic-ut-personal-names",
-          "description": "- - ⭐ 29 🟢 november",
+          "description": "- - ⭐ 31 🟢 november",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30884,7 +30879,7 @@
             "open_issues": 0,
             "owner": "utuhiro78",
             "repo": "mozcdic-ut-personal-names",
-            "stars": 30,
+            "stars": 31,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
@@ -30892,7 +30887,7 @@
         {
           "node_type": "item",
           "title": "🔗 mozcdic-ut-sudachidict",
-          "description": "- - ⭐ 25 🟢 october",
+          "description": "- - ⭐ 27 🟢 october",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30905,7 +30900,7 @@
             "open_issues": 0,
             "owner": "utuhiro78",
             "repo": "mozcdic-ut-sudachidict",
-            "stars": 26,
+            "stars": 27,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:22.918Z"
@@ -30913,7 +30908,7 @@
         {
           "node_type": "item",
           "title": "🔗 kagome-dict",
-          "description": "- - ⭐ 15 🟢 last saturday",
+          "description": "- - ⭐ 15 🟢 november",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30938,7 +30933,7 @@
         {
           "node_type": "item",
           "title": "🔗 canna",
-          "description": "- - ⭐ 15 🟢 september",
+          "description": "- - ⭐ 15 🟢 today",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30947,7 +30942,7 @@
             "id": 976524925,
             "language": "Perl",
             "license": "NOASSERTION",
-            "last_commit": "2026-09-27T13:16:18Z",
+            "last_commit": "2026-11-30T09:32:47Z",
             "open_issues": 11,
             "owner": "canna-input",
             "repo": "canna",
@@ -30959,7 +30954,7 @@
         {
           "node_type": "item",
           "title": "🔗 kansai-accent-dictionary",
-          "description": "- - ⭐ 3 🟡 june",
+          "description": "- - ⭐ 4 🟡 june",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -30980,7 +30975,7 @@
         {
           "node_type": "item",
           "title": "🔗 jitendex",
-          "description": "- - ⭐ 553 🟢 last friday",
+          "description": "- - ⭐ 555 🟢 yesterday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -31008,7 +31003,7 @@
         {
           "node_type": "item",
           "title": "🔗 karukan",
-          "description": "- - ⭐ 798 🟢 last saturday",
+          "description": "- - ⭐ 808 🟢 november",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -31040,7 +31035,7 @@
         {
           "node_type": "item",
           "title": "🔗 shitto-mania-dic",
-          "description": "- - ⭐ 0 🟢 last tuesday",
+          "description": "- - ⭐ 0 🟢 november",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -31112,7 +31107,7 @@
         {
           "node_type": "item",
           "title": "🔗 mzimeja",
-          "description": "- - ⭐ 19 🟢 last thursday",
+          "description": "- - ⭐ 19 🟢 last friday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -31121,7 +31116,7 @@
             "id": 55282742,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T08:49:01Z",
+            "last_commit": "2026-12-01T01:00:07Z",
             "open_issues": 1,
             "owner": "katahiromz",
             "repo": "mzimeja",
@@ -31148,7 +31143,7 @@
         {
           "node_type": "item",
           "title": "🔗 japanesekeyboard",
-          "description": "- - ⭐ 375 🟢 last friday",
+          "description": "- - ⭐ 378 🟢 last thursday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -31157,11 +31152,11 @@
             "id": 696033236,
             "language": "Kotlin",
             "license": "MIT",
-            "last_commit": "2026-11-29T13:38:39Z",
-            "open_issues": 38,
+            "last_commit": "2026-11-30T23:17:29Z",
+            "open_issues": 34,
             "owner": "KazumaProject",
             "repo": "JapaneseKeyboard",
-            "stars": 377,
+            "stars": 378,
             "topics": [
               "japanese-kana",
               "keyboard"
@@ -31172,7 +31167,7 @@
         {
           "node_type": "item",
           "title": "🔗 Sumibi",
-          "description": "- - ⭐ 67 🟢 last friday",
+          "description": "- - ⭐ 67 🟢 november",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -31193,7 +31188,7 @@
         {
           "node_type": "item",
           "title": "🔗 rakukan",
-          "description": "- - ⭐ 47 🟢 last saturday",
+          "description": "- - ⭐ 46 🟢 november",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -31261,11 +31256,11 @@
             "id": 1395172468,
             "language": "C#",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T19:40:34Z",
-            "open_issues": 325,
+            "last_commit": "2026-12-01T07:00:01Z",
+            "open_issues": 313,
             "owner": "yksr-melt",
             "repo": "Meltype",
-            "stars": 1718,
+            "stars": 1760,
             "topics": [
               "ime",
               "japanese",
@@ -32179,7 +32174,7 @@
             {
               "node_type": "item",
               "title": "🔗 cjk-compsci-terms",
-              "description": "- - ⭐ 160 🟢 october",
+              "description": "- - ⭐ 161 🟢 october",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -32483,7 +32478,7 @@
                 "id": 1130486184,
                 "language": null,
                 "license": "NOASSERTION",
-                "last_commit": "2026-05-26T06:06:24Z",
+                "last_commit": "2026-11-30T07:30:26Z",
                 "open_issues": 1,
                 "owner": "UEC-InabaLab",
                 "repo": "ETCDataset",
@@ -32604,7 +32599,7 @@
             {
               "node_type": "item",
               "title": "🔗 open2ch-dialogue-corpus",
-              "description": "- - ⭐ 103 🔴 june 2021",
+              "description": "- - ⭐ 104 🔴 june 2021",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -32769,7 +32764,7 @@
             {
               "node_type": "item",
               "title": "🔗 kokorochat",
-              "description": "- - ⭐ 27 🟢 last tuesday",
+              "description": "- - ⭐ 27 🟢 november",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -32838,7 +32833,7 @@
             {
               "node_type": "item",
               "title": "🔗 ETCDataset",
-              "description": "- - ⭐ 14 🟡 may",
+              "description": "- - ⭐ 14 🟢 today",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -32847,7 +32842,7 @@
                 "id": 1130486184,
                 "language": null,
                 "license": "NOASSERTION",
-                "last_commit": "2026-05-26T06:06:24Z",
+                "last_commit": "2026-11-30T07:30:26Z",
                 "open_issues": 1,
                 "owner": "UEC-InabaLab",
                 "repo": "ETCDataset",
@@ -32923,7 +32918,7 @@
                     "open_issues": 0,
                     "owner": "kanjialive",
                     "repo": "kanji-data-media",
-                    "stars": 441,
+                    "stars": 442,
                     "topics": [
                       "japanese",
                       "japanese-font",
@@ -32950,8 +32945,8 @@
                     "id": 6981206,
                     "language": "Ruby",
                     "license": "MIT",
-                    "last_commit": "2026-11-23T22:54:06Z",
-                    "open_issues": 6,
+                    "last_commit": "2026-11-30T22:53:43Z",
+                    "open_issues": 4,
                     "owner": "willnet",
                     "repo": "gimei",
                     "stars": 426,
@@ -33554,6 +33549,27 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "lawtext",
+                  "description": "Plain text format for Japanese law",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Plain text format for Japanese law",
+                    "homepage": "https://yamachig.github.io/Lawtext/",
+                    "id": 113324715,
+                    "language": "TypeScript",
+                    "license": "MIT",
+                    "last_commit": "2026-11-29T17:06:22Z",
+                    "open_issues": 0,
+                    "owner": "yamachig",
+                    "repo": "Lawtext",
+                    "stars": 103,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-29T00:35:22.918Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "jlpt-word-list",
                   "description": "Japanese word list from JLPT vocabulary",
                   "children": [],
@@ -33573,27 +33589,6 @@
                       "data",
                       "resources"
                     ]
-                  },
-                  "first_seen": "2026-08-29T00:35:22.918Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "lawtext",
-                  "description": "Plain text format for Japanese law",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "Plain text format for Japanese law",
-                    "homepage": "https://yamachig.github.io/Lawtext/",
-                    "id": 113324715,
-                    "language": "TypeScript",
-                    "license": "MIT",
-                    "last_commit": "2026-11-29T17:06:22Z",
-                    "open_issues": 0,
-                    "owner": "yamachig",
-                    "repo": "Lawtext",
-                    "stars": 101,
-                    "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
                 },
@@ -34074,7 +34069,7 @@
                     "id": 44466151,
                     "language": null,
                     "license": "CC-BY-SA-4.0",
-                    "last_commit": "2026-11-20T01:36:56Z",
+                    "last_commit": "2026-12-01T05:34:56Z",
                     "open_issues": 3,
                     "owner": "shikeda",
                     "repo": "HDIC",
@@ -34360,8 +34355,8 @@
                     "id": 237239739,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-22T21:20:27Z",
-                    "open_issues": 22,
+                    "last_commit": "2026-12-01T02:24:47Z",
+                    "open_issues": 23,
                     "owner": "sylhare",
                     "repo": "kanji",
                     "stars": 31,
@@ -34872,6 +34867,27 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "j-tau-bench",
+                  "description": "J-tau: A Japanese tau-bench for Benchmarking Tool-Agent-User Interaction in Real-World Domains",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "J-tau: A Fully Localized Japanese Benchmark for Tool-Agent-User Interaction",
+                    "homepage": null,
+                    "id": 1217671326,
+                    "language": "Python",
+                    "license": "NOASSERTION",
+                    "last_commit": "2026-10-15T04:31:09Z",
+                    "open_issues": 1,
+                    "owner": "sbintuitions",
+                    "repo": "j-tau-bench",
+                    "stars": 19,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-29T00:35:22.918Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "JaNLI",
                   "description": "Japanese Adversarial Natural Language Inference Dataset",
                   "children": [],
@@ -34962,27 +34978,6 @@
                 },
                 {
                   "node_type": "item",
-                  "title": "j-tau-bench",
-                  "description": "J-tau: A Japanese tau-bench for Benchmarking Tool-Agent-User Interaction in Real-World Domains",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "J-tau: A Fully Localized Japanese Benchmark for Tool-Agent-User Interaction",
-                    "homepage": null,
-                    "id": 1217671326,
-                    "language": "Python",
-                    "license": "NOASSERTION",
-                    "last_commit": "2026-10-15T04:31:09Z",
-                    "open_issues": 1,
-                    "owner": "sbintuitions",
-                    "repo": "j-tau-bench",
-                    "stars": 18,
-                    "topics": []
-                  },
-                  "first_seen": "2026-08-29T00:35:22.918Z"
-                },
-                {
-                  "node_type": "item",
                   "title": "japanese-family-names",
                   "description": "Top 5000 Japanese family names, with readings, ordered by frequency.",
                   "children": [],
@@ -35035,7 +35030,7 @@
                     "id": 474831645,
                     "language": null,
                     "license": null,
-                    "last_commit": "2026-11-29T21:58:22Z",
+                    "last_commit": "2026-12-01T04:55:39Z",
                     "open_issues": 0,
                     "owner": "kissge",
                     "repo": "elaws-history",
@@ -37844,7 +37839,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 house-of-representatives",
-                  "description": "- - ⭐ 184 🟢 last tuesday",
+                  "description": "- - ⭐ 184 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -38171,7 +38166,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 pdmocrdataset-part1",
-                  "description": "- - ⭐ 82 🔴 june 2024",
+                  "description": "- - ⭐ 83 🔴 june 2024",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -38192,7 +38187,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 huriganacorpus-ndlbib",
-                  "description": "- - ⭐ 33 🔴 september 2021",
+                  "description": "- - ⭐ 34 🟢 last wednesday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -38234,7 +38229,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 hirakanadic",
-                  "description": "📥 59 📦 15k ⭐ 7 🔴 july 2023",
+                  "description": "📥 60 📦 15k ⭐ 7 🔴 july 2023",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -38576,7 +38571,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 data_set",
-                  "description": "- - ⭐ 54 🔴 january 2025",
+                  "description": "- - ⭐ 55 🔴 january 2025",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -38645,7 +38640,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 PAX_SAPIENTICA",
-                  "description": "- - ⭐ 197 🟡 december 2025",
+                  "description": "- - ⭐ 199 🟡 december 2025",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -39263,7 +39258,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 kanji-data-media",
-                  "description": "- - ⭐ 440 🟢 september",
+                  "description": "- - ⭐ 442 🟢 september",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -39276,7 +39271,7 @@
                     "open_issues": 0,
                     "owner": "kanjialive",
                     "repo": "kanji-data-media",
-                    "stars": 441,
+                    "stars": 442,
                     "topics": [
                       "japanese",
                       "japanese-font",
@@ -39294,7 +39289,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 reazonspeech",
-                  "description": "- - ⭐ 407 🟡 june",
+                  "description": "- - ⭐ 406 🟡 june",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -39638,7 +39633,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 jmed-llm",
-                  "description": "- - ⭐ 59 🔴 september 2024",
+                  "description": "- - ⭐ 60 🔴 september 2024",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -39659,7 +39654,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 lawtext",
-                  "description": "- - ⭐ 101 🟢 october",
+                  "description": "- - ⭐ 102 🟢 yesterday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -39672,7 +39667,7 @@
                     "open_issues": 0,
                     "owner": "yamachig",
                     "repo": "Lawtext",
-                    "stars": 101,
+                    "stars": 103,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -39836,7 +39831,7 @@
                     "id": 474831645,
                     "language": null,
                     "license": null,
-                    "last_commit": "2026-11-29T21:58:22Z",
+                    "last_commit": "2026-12-01T04:55:39Z",
                     "open_issues": 0,
                     "owner": "kissge",
                     "repo": "elaws-history",
@@ -39873,7 +39868,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 hdic",
-                  "description": "- - ⭐ 45 🟢 last friday",
+                  "description": "- - ⭐ 45 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -39882,7 +39877,7 @@
                     "id": 44466151,
                     "language": null,
                     "license": "CC-BY-SA-4.0",
-                    "last_commit": "2026-11-20T01:36:56Z",
+                    "last_commit": "2026-12-01T05:34:56Z",
                     "open_issues": 3,
                     "owner": "shikeda",
                     "repo": "HDIC",
@@ -39894,7 +39889,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 awesome-japan-opendata",
-                  "description": "- - ⭐ 175 🟡 august",
+                  "description": "- - ⭐ 176 🟡 august",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -40175,7 +40170,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 gimei",
-                  "description": "- - ⭐ 425 🟢 november",
+                  "description": "- - ⭐ 426 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -40184,8 +40179,8 @@
                     "id": 6981206,
                     "language": "Ruby",
                     "license": "MIT",
-                    "last_commit": "2026-11-23T22:54:06Z",
-                    "open_issues": 6,
+                    "last_commit": "2026-11-30T22:53:43Z",
+                    "open_issues": 4,
                     "owner": "willnet",
                     "repo": "gimei",
                     "stars": 426,
@@ -40247,7 +40242,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 kanji",
-                  "description": "- - ⭐ 31 🟢 yesterday",
+                  "description": "- - ⭐ 31 🟢 november",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -40256,8 +40251,8 @@
                     "id": 237239739,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-22T21:20:27Z",
-                    "open_issues": 22,
+                    "last_commit": "2026-12-01T02:24:47Z",
+                    "open_issues": 23,
                     "owner": "sylhare",
                     "repo": "kanji",
                     "stars": 31,
@@ -40359,7 +40354,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 jlpt-word-list",
-                  "description": "- - ⭐ 101 🔴 february 2022",
+                  "description": "- - ⭐ 102 🔴 february 2022",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -40536,7 +40531,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 cejc_yomichan_freq_dict",
-                  "description": "- - ⭐ 15 🔴 june 2023",
+                  "description": "- - ⭐ 16 🔴 june 2023",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -40940,7 +40935,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 JSTS-Neg",
-                  "description": "- - ⭐ 3 🟢 september",
+                  "description": "- - ⭐ 3 🟢 yesterday",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -41244,7 +41239,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 japanese-llm-benchmark",
-                  "description": "- - ⭐ 53 🟡 july",
+                  "description": "- - ⭐ 52 🟡 july",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -41535,7 +41530,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 jlpt-kanji-dictionary",
-                  "description": "- - ⭐ 44 🔴 may 2025",
+                  "description": "- - ⭐ 45 🔴 may 2025",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -41572,7 +41567,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 pfgen-bench",
-                  "description": "- - ⭐ 110 🟡 august",
+                  "description": "- - ⭐ 111 🟡 august",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -41593,7 +41588,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 j-tau-bench",
-                  "description": "- - ⭐ 18 🟢 october",
+                  "description": "- - ⭐ 19 🟢 october",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -41606,7 +41601,7 @@
                     "open_issues": 1,
                     "owner": "sbintuitions",
                     "repo": "j-tau-bench",
-                    "stars": 18,
+                    "stars": 19,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:35:22.918Z"
@@ -41677,7 +41672,7 @@
                 {
                   "node_type": "item",
                   "title": "🔗 adlib",
-                  "description": "- - ⭐ 3 🟡 april",
+                  "description": "- - ⭐ 4 🟡 april",
                   "children": [],
                   "repo_info": {
                     "archived": false,
@@ -42975,7 +42970,7 @@
         {
           "node_type": "item",
           "title": "🔗 nlpbook",
-          "description": "- - ⭐ 14 🟢 yesterday",
+          "description": "- - ⭐ 14 🟢 last thursday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -43382,10 +43377,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T05:32:11Z",
-            "open_issues": 0,
+            "open_issues": 2,
             "owner": "llm-jp",
             "repo": "awesome-japanese-llm",
-            "stars": 1449,
+            "stars": 1450,
             "topics": [
               "foundation-models",
               "generative-ai",
@@ -43561,7 +43556,7 @@
         {
           "node_type": "item",
           "title": "🔗 GEC-Info-ja",
-          "description": "- - ⭐ 14 🔴 april 2025",
+          "description": "- - ⭐ 15 🔴 april 2025",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -43655,7 +43650,7 @@
         {
           "node_type": "item",
           "title": "🔗 awesome-japanese-llm",
-          "description": "- - ⭐ 1.4k 🟢 yesterday",
+          "description": "- - ⭐ 1.4k 🟢 last saturday",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -43665,10 +43660,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T05:32:11Z",
-            "open_issues": 0,
+            "open_issues": 2,
             "owner": "llm-jp",
             "repo": "awesome-japanese-llm",
-            "stars": 1449,
+            "stars": 1450,
             "topics": [
               "foundation-models",
               "generative-ai",
@@ -43712,7 +43707,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2023-09-25T15:36:33Z",
-            "open_issues": 14,
+            "open_issues": 13,
             "owner": "vaaaaanquish",
             "repo": "Awesome-Rust-MachineLearning",
             "stars": 2265,
@@ -43761,7 +43756,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:43:35.565Z",
+    "last_updated": "2026-12-01T07:00:37.985Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Japanese natural language processing (NLP): Python libraries, LLMs, dictionaries, corpora, and datasets. Includes Claude Code and Codex skills to search resources.",
@@ -43769,8 +43764,8 @@
       "id": 501192860,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-29T17:43:10Z",
-      "open_issues": 5,
+      "last_commit": "2026-11-30T17:41:12Z",
+      "open_issues": 4,
       "owner": "taishi-i",
       "repo": "awesome-japanese-nlp-resources",
       "stars": 1036,
@@ -43787,7 +43782,7 @@
         "nlp-library"
       ]
     },
-    "original_repository_sha": "9bb2780a064237bef163d9497f22d349c570d0aa",
+    "original_repository_sha": "e3a1b88bc563b2ac4275b5f541e6d492363734c4",
     "enhanced_repository": "enhansome/enhansome-japanese-nlp-resources",
     "enhanced_repository_description": null,
     "title": "awesome-japanese-nlp-resources with stars"
